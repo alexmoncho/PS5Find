@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T21:42:10+00:00",
+ "actualizado": "2026-11-28T22:40:28+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim (Sony)",
+   "precio": 390.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-sony-1329247036",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-28T22:40:10.287919+00:00",
+   "modelo": "PS5",
+   "ciudad": "Castellón de la Plana/Castelló de la Plana",
+   "distancia_km": 315.67954273612753,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Fat",
+   "precio": 380.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-fat-1329242081",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-28T22:40:10.287919+00:00",
+   "modelo": "PS5",
+   "ciudad": "Zaragoza",
+   "distancia_km": 275.1787281294813,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Pro",
