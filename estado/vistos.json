@@ -2341,7 +2341,29 @@
   "Wallapop:e65qxxr4k06o:400": "2026-11-28T22:40:10.287919+00:00",
   "Wallapop:8j38772wqlz9:500": "2026-11-28T22:40:10.287919+00:00",
   "Wallapop:36e533og7q6d:415": "2026-11-28T22:40:10.287919+00:00",
-  "Wallapop:nz08nn29e76o:300": "2026-11-28T22:40:10.287919+00:00"
+  "Wallapop:nz08nn29e76o:300": "2026-11-28T22:40:10.287919+00:00",
+  "Wallapop:pzpkll7qglj3:750": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:nz08nndlkd6o:222": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:e65qxxelop6o:719": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:ejkmggr0q9zx:575": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:mzn3rrpx8kjn:650": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:pzpkll770mj3:570": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:9jdwoovmm96k:450": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:8z88ooerqdz3:600": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:8z88ooe2ylz3:600": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:xzogyy070wj9:250": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:9jdwoovnpd6k:600": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:nz08nnd8pe6o:220": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:mzn3rrp200jn:520": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:ejkmggr891zx:620": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:qzmmqqnyvxzv:750": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:xzogyy0r34j9:550": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:w67vmmegw86x:550": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:xzogyy0vk7j9:740": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:8j3877gy32z9:160": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:36e533vwk86d:629": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:pj943o80lm6e:125": "2026-11-28T23:38:16.069314+00:00",
+  "Wallapop:4z48wwk0mvjy:255": "2026-11-28T23:38:16.069314+00:00"
  },
  "activos": [
   {
@@ -3194,6 +3216,18 @@
    "modelo": "PS5",
    "ciudad": "Zaragoza",
    "distancia_km": 275.1787281294813,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1329248239",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-28T23:38:16.069314+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1736.9440746886137,
    "buen_precio": true
   }
  ],
