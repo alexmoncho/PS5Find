@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T13:38:53+00:00",
+ "actualizado": "2026-11-29T14:45:16+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro 2TB con Lector de Discos",
+   "precio": 660.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-2tb-con-lector-de-discos-1329417876",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T14:44:58.311499+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Arrecife",
+   "distancia_km": 1557.7577125313878,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) muy poco eso perfecta",
