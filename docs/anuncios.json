@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T08:28:27+00:00",
+ "actualizado": "2026-11-29T09:27:03+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) muy poco eso perfecta",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-muy-poco-eso-perfecta-1329297434",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T09:26:44.660355+00:00",
+   "modelo": "PS5",
+   "ciudad": "Costa Adeje",
+   "distancia_km": 1814.8915902607775,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Pro",

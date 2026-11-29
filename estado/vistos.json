@@ -2439,7 +2439,23 @@
   "Wallapop:pj9433l03m6e:409": "2026-11-29T08:28:11.319017+00:00",
   "Wallapop:36e533rg0n6d:490": "2026-11-29T08:28:11.319017+00:00",
   "Wallapop:pzpkllm7vlj3:450": "2026-11-29T08:28:11.319017+00:00",
-  "Wallapop:4z48ww25nrjy:450": "2026-11-29T08:28:11.319017+00:00"
+  "Wallapop:4z48ww25nrjy:450": "2026-11-29T08:28:11.319017+00:00",
+  "Wallapop:qjwrxx885g6o:125": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:wzvgww85ldzl:140": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:xzogyyq0gwj9:150": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:e65qxx592p6o:725": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:p618pp2qydz5:695": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:v6gpddqgq76e:600": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:x6qq558ynn6y:700": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:8j38779m2yz9:230": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:wzyrmm8erx65:140": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:9jdwoorogl6k:530": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:wzyrmm0wex65:700": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:3zlmvv7w5qjx:700": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:8j3877ldmyz9:420": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:3zlmvv7rw8jx:500": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:pzpkllmqw9j3:130": "2026-11-29T09:26:44.660355+00:00",
+  "Wallapop:x6qq55v4w56y:749": "2026-11-29T09:26:44.660355+00:00"
  },
  "activos": [
   {
@@ -3317,6 +3333,18 @@
    "ciudad": "El Tablero",
    "distancia_km": 1779.1274100783712,
    "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) muy poco eso perfecta",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-muy-poco-eso-perfecta-1329297434",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T09:26:44.660355+00:00",
+   "modelo": "PS5",
+   "ciudad": "Costa Adeje",
+   "distancia_km": 1814.8915902607775,
+   "buen_precio": false
   }
  ],
  "fallos": {
