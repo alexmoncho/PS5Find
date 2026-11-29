@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T19:52:09+00:00",
+ "actualizado": "2026-11-29T20:46:11+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Ps5 Slim 1TB",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-1329540709",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T20:45:52.920598+00:00",
+   "modelo": "PS5",
+   "ciudad": "Córdoba",
+   "distancia_km": 294.9833205475557,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 (PlayStation 5) Marvel's Wolverine Ed. Lim.",
+   "precio": 200.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-marvel-s-wolverine-ed-lim-1329534798",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T20:45:52.920598+00:00",
+   "modelo": "PS5",
+   "ciudad": "San Jose",
+   "distancia_km": 1791.0158932016222,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
