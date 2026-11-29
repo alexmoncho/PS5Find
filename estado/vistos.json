@@ -2382,7 +2382,21 @@
   "Wallapop:3zlmvv5w7qjx:740": "2026-11-29T00:57:36.653613+00:00",
   "Wallapop:wzvgwwk18dzl:630": "2026-11-29T00:57:36.653613+00:00",
   "Wallapop:xzogyy0qqwj9:400": "2026-11-29T00:57:36.653613+00:00",
-  "Wallapop:qzmmqrr1mxzv:360": "2026-11-29T00:57:36.653613+00:00"
+  "Wallapop:qzmmqrr1mxzv:360": "2026-11-29T00:57:36.653613+00:00",
+  "Wallapop:w67vmm99596x:670": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:p618pp1d22z5:169": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:36e533govy6d:510": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:4z48ww38yljy:169": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:8z88oo9ke8z3:550": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:v6gpddn2x76e:200": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:nz08nnx0le6o:629": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:8z88oo91rrz3:190": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:4z48ww3yl8jy:169": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:x6qq552x5n6y:400": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:vjrennvel8zk:750": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:nz08nnx2rv6o:345": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:0j2800k42rjy:290": "2026-11-29T02:12:38.900650+00:00",
+  "Wallapop:8j3877omn2z9:440": "2026-11-29T02:12:38.900650+00:00"
  },
  "activos": [
   {
@@ -3247,6 +3261,18 @@
    "modelo": "PS5 Pro",
    "ciudad": "Las Palmas de Gran Canaria",
    "distancia_km": 1736.9440746886137,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1329263203",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T02:12:38.900650+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "El Tablero",
+   "distancia_km": 1779.1274100783712,
    "buen_precio": true
   }
  ],

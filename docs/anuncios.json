@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T00:57:52+00:00",
+ "actualizado": "2026-11-29T02:12:56+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1329263203",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T02:12:38.900650+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "El Tablero",
+   "distancia_km": 1779.1274100783712,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 pro",
