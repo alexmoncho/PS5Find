@@ -3016,7 +3016,24 @@
   "Wallapop:vjrenl10mxzk:470": "2026-11-29T22:43:31.593292+00:00",
   "Wallapop:v6gpd8e3on6e:350": "2026-11-29T22:43:31.593292+00:00",
   "Wallapop:0j280mqekejy:420": "2026-11-29T22:43:31.593292+00:00",
-  "Wallapop:pzpklvdp8kj3:420": "2026-11-29T22:43:31.593292+00:00"
+  "Wallapop:pzpklvdp8kj3:420": "2026-11-29T22:43:31.593292+00:00",
+  "Wallapop:qjwrxm153q6o:685": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:8j3873294yz9:120": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:v6gpd8kq276e:600": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:pzpklv5x59j3:180": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:0j280mgoqnjy:750": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:xzogyed0n5j9:700": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:xzogyed094j9:550": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:xzogyed0klj9:640": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:ejkmg1dde1zx:210": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:p618pxeqo7z5:750": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:3zlmvodkynjx:580": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:8z88oyrw1dz3:740": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:w67vmqrxqw6x:610": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:pzpklv5m8mj3:650": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:pj9438r0p26e:350": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:0j280mggqejy:325": "2026-11-29T23:42:04.413358+00:00",
+  "Wallapop:wzyrmdooo265:450": "2026-11-29T23:42:04.413358+00:00"
  },
  "activos": [
   {
@@ -4013,6 +4030,18 @@
    "modelo": "PS5",
    "ciudad": "San Jose",
    "distancia_km": 1791.0158932016222,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X Negra",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1329572561",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T23:42:04.413358+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Cartagena",
+   "distancia_km": 388.6974791287802,
    "buen_precio": true
   }
  ],

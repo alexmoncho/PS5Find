@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:43:47+00:00",
+ "actualizado": "2026-11-29T23:42:22+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X Negra",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1329572561",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-29T23:42:04.413358+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Cartagena",
+   "distancia_km": 388.6974791287802,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Ps5 Slim 1TB",
