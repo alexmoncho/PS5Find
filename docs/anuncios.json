@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T23:42:22+00:00",
+ "actualizado": "2026-11-30T01:04:38+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PS5 Slim 1TB con Lector de disco",
+   "precio": 449.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-slim-1tb-con-lector-de-disco-1329577807",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T01:04:20.447205+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Ronda",
+   "distancia_km": 427.27638667126223,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Xbox Series X Negra",
