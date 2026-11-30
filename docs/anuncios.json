@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T10:47:37+00:00",
+ "actualizado": "2026-11-30T11:57:42+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 389.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1329701858",
+   "entrega": "En mano, 0 km",
+   "visto": "2026-11-30T11:57:24.174602+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.14329791696972188,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1329694609",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T11:57:24.174602+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Zaragoza",
+   "distancia_km": 274.51595595707425,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim de disco",
