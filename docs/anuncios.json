@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T11:57:42+00:00",
+ "actualizado": "2026-11-30T13:15:31+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 (PS5)",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-1329731295",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T13:15:13.586182+00:00",
+   "modelo": "PS5",
+   "ciudad": "Puebla de Soto",
+   "distancia_km": 346.6099397359195,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
