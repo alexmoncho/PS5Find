@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T13:15:31+00:00",
+ "actualizado": "2026-11-30T14:45:43+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Sony PlayStation 5 Slim con lector de discos",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-slim-con-lector-de-discos-1329758289",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T14:45:24.270800+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Málaga",
+   "distancia_km": 416.3517260736661,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X 1TB",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1329752721",
+   "entrega": "En mano, 43 km",
+   "visto": "2026-11-30T14:45:24.270800+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "San Lorenzo de El Escorial",
+   "distancia_km": 42.65236052840578,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 (PS5)",
