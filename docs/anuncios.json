@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T14:45:43+00:00",
+ "actualizado": "2026-11-30T15:59:13+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,54 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PS5 (PlayStation 5) Marvel Spider-Man 2",
+   "precio": 200.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-playstation-5-marvel-spider-man-2-1329784995",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T15:58:52.735946+00:00",
+   "modelo": "PS5",
+   "ciudad": "Sevilla",
+   "distancia_km": 387.9129061450046,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Slim 1TB",
+   "precio": 425.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1tb-1329778507",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T15:58:52.735946+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Murcia",
+   "distancia_km": 350.41625225701137,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1329597371",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T15:58:52.735946+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Barcelona",
+   "distancia_km": 508.57608944201013,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S Blanca",
+   "precio": 200.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1329784841",
+   "entrega": "En mano, 20 km",
+   "visto": "2026-11-30T15:58:52.735946+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Torrejón de Ardoz",
+   "distancia_km": 20.070026476914492,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Sony PlayStation 5 Slim con lector de discos",
