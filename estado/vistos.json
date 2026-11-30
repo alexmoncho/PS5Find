@@ -3080,7 +3080,30 @@
   "Wallapop:wzvgwx3x8dzl:350": "2026-11-30T05:45:34.587737+00:00",
   "Wallapop:x6qq5rq11o6y:410": "2026-11-30T05:45:34.587737+00:00",
   "Wallapop:vjrenlvonxzk:350": "2026-11-30T05:45:34.587737+00:00",
-  "Wallapop:4z48wd3nmvjy:350": "2026-11-30T05:45:34.587737+00:00"
+  "Wallapop:4z48wd3nmvjy:350": "2026-11-30T05:45:34.587737+00:00",
+  "Wallapop:p618pxmyx5z5:550": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:vjrenlmrw8zk:550": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:ejkmg1nkx1zx:400": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:ejkmg1n4mpzx:500": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:ejkmg1nxx9zx:750": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:mzn3r9mypkjn:720": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:qzmmq21relzv:209": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:3zlmvoxlv4jx:700": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:e65qx42nxg6o:680": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:ejkmg1wy5qzx:495": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:v6gpd8ny776e:399": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:p618px10yxz5:630": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:pj9438qp3o6e:700": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:pzpklv3mn5j3:560": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:qjwrxmvgvq6o:400": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:4z48wd334wjy:135": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:e65qx42e1p6o:300": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:v6gpd8nk0n6e:625": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:nz08n7xy7e6o:720": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:3zlmvoxmk4jx:500": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:pzpklv5x59j3:175": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:9jdwog41n46k:350": "2026-11-30T07:27:39.797045+00:00",
+  "Wallapop:x6qq5r2xw56y:390": "2026-11-30T07:27:39.797045+00:00"
  },
  "activos": [
   {
@@ -4101,6 +4124,18 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Ronda",
    "distancia_km": 427.27638667126223,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 (PS5) Digital Edition",
+   "precio": 399.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1329603464",
+   "entrega": "Envío protegido",
+   "visto": "2026-11-30T07:27:39.797045+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Valladolid",
+   "distancia_km": 161.574119055054,
    "buen_precio": false
   }
  ],
