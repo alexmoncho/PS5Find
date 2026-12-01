@@ -3692,7 +3692,30 @@
   "Wallapop:8z88yve3y8z3:375": "2026-11-30T23:05:40.442577+00:00",
   "Wallapop:pzpkv87o4kj3:400": "2026-11-30T23:05:40.442577+00:00",
   "Wallapop:qzmm2gnvmyzv:300": "2026-11-30T23:05:40.442577+00:00",
-  "Wallapop:8z88yvro11z3:410": "2026-11-30T23:05:40.442577+00:00"
+  "Wallapop:8z88yvro11z3:410": "2026-11-30T23:05:40.442577+00:00",
+  "Wallapop:3zlmoexk0qjx:740": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:wzyrdevx5265:420": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:8z88yv9k3rz3:750": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:3zlmoex8gqjx:450": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:p618x9171gz5:600": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:qjwrmlvd9w6o:670": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:w67vq89gg76x:200": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:0j28m9kynvjy:650": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:mzn394mgnyjn:311": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:mzn394m420jn:350": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:p618x919odz5:750": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:3zlmoe5oy2jx:750": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:nzxe3d9o9162:620": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:wzvgx931kqzl:700": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:wzvgx93mo7zl:200": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:qzmm2gnl9xzv:525": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:pzpkv870g4j3:649": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:pj948dqym26e:750": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:36e5q9vqdy6d:750": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:pzpkv83gx5j3:320": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:w67vq893g76x:360": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:ejkm12w2yyzx:340": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:mzn394prngjn:425": "2026-12-01T00:22:43.012431+00:00"
  },
  "activos": [
   {
@@ -4917,6 +4940,18 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 1.008737450275319,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim 1TB (PlayStation 5)",
+   "precio": 311.15,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-1329925149",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-01T00:22:43.012431+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.8330955035591535,
    "buen_precio": true
   }
  ],
