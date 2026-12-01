@@ -3742,7 +3742,16 @@
   "Wallapop:xzogekonw2j9:400": "2026-12-01T02:35:33.966416+00:00",
   "Wallapop:8j383vokr2z9:345": "2026-12-01T02:35:33.966416+00:00",
   "Wallapop:8j383voovyz9:500": "2026-12-01T02:35:33.966416+00:00",
-  "Wallapop:8z88yvw7ddz3:380": "2026-12-01T02:35:33.966416+00:00"
+  "Wallapop:8z88yvw7ddz3:380": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:wzvgx9d1ddzl:600": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:qjwrmlg5dk6o:520": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:v6gp8m3q9m6e:500": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:p618x9mmd5z5:700": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:mzn3947m97jn:600": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:qzmm2g0v3yzv:423": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:8z88yv9k3rz3:700": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:ejkm12w4nrzx:315": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:8z88yvp21dz3:540": "2026-12-01T04:57:28.778938+00:00"
  },
  "activos": [
   {
@@ -5016,6 +5025,18 @@
    "ciudad": "Zaragoza",
    "distancia_km": 272.9993266889559,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Ps5 Slim 1TB",
+   "precio": 315.2,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1329925571",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-01T04:57:28.778938+00:00",
+   "modelo": "PS5",
+   "ciudad": "El Aeroport del Prat",
+   "distancia_km": 496.1102294025646,
+   "buen_precio": true
   }
  ],
  "fallos": {
