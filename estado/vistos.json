@@ -3751,7 +3751,32 @@
   "Wallapop:qzmm2g0v3yzv:423": "2026-12-01T04:57:28.778938+00:00",
   "Wallapop:8z88yv9k3rz3:700": "2026-12-01T04:57:28.778938+00:00",
   "Wallapop:ejkm12w4nrzx:315": "2026-12-01T04:57:28.778938+00:00",
-  "Wallapop:8z88yvp21dz3:540": "2026-12-01T04:57:28.778938+00:00"
+  "Wallapop:8z88yvp21dz3:540": "2026-12-01T04:57:28.778938+00:00",
+  "Wallapop:vjrely3n88zk:420": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:3zlmoe7v98jx:350": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:nzxe3dpog562:660": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:mzn394xyl7jn:150": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:0j28m9l5dejy:670": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:e65q4ml05m6o:209": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:36e5q9rl1n6d:325": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:wzyrde01d565:130": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:nz0879l3yv6o:209": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:nzxe3dp84562:730": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:8z88yvlpxrz3:700": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:ejkm120n09zx:400": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:wzvgx952xdzl:150": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:x6qqrlovgq6y:135": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:x6qqrlovny6y:720": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:wzvgx95201zl:700": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:xzogek1g15j9:500": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:9jdwgdr7926k:150": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:w67vq8l3my6x:750": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:8j383vlv02z9:730": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:nzxe3dpdlm62:650": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:xzogekwyw2j9:180": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:p618x9mno2z5:500": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:qjwrmlg2qq6o:350": "2026-12-01T07:17:28.418348+00:00",
+  "Wallapop:w67vq8lwr86x:420": "2026-12-01T07:17:28.418348+00:00"
  },
  "activos": [
   {
@@ -5037,6 +5062,18 @@
    "ciudad": "El Aeroport del Prat",
    "distancia_km": 496.1102294025646,
    "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1329959571",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-01T07:17:28.418348+00:00",
+   "modelo": "PS5",
+   "ciudad": "Santander",
+   "distancia_km": 339.4514337725451,
+   "buen_precio": false
   }
  ],
  "fallos": {
