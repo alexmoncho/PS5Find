@@ -3715,7 +3715,34 @@
   "Wallapop:pzpkv83gx5j3:320": "2026-12-01T00:22:43.012431+00:00",
   "Wallapop:w67vq893g76x:360": "2026-12-01T00:22:43.012431+00:00",
   "Wallapop:ejkm12w2yyzx:340": "2026-12-01T00:22:43.012431+00:00",
-  "Wallapop:mzn394prngjn:425": "2026-12-01T00:22:43.012431+00:00"
+  "Wallapop:mzn394prngjn:425": "2026-12-01T00:22:43.012431+00:00",
+  "Wallapop:e65q4mdp0k6o:460": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:qzmm2g0o1xzv:310": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:qjwrmlg2qq6o:300": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:vjrelym9kwzk:180": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:wzyrdegnx565:590": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:nzxe3dgllm62:190": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:xzogekwkp2j9:499": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:wzvgx9vxq4zl:535": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:9jdwgd4og96k:580": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:pzpkv83lelj3:650": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:x6qqrl27ee6y:700": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:v6gp8mnyq56e:700": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:vjrelyvg7lzk:600": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:v6gp8mnw0m6e:550": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:4z48do3xqrjy:520": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:9jdwgd41446k:575": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:3zlmoexxy8jx:650": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:pzpkv8355kj3:700": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:xzogekod82j9:650": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:8z88yve3rdz3:140": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:x6qqrl2eyq6y:655": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:xzogekwg87j9:250": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:v6gp8m30376e:345": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:xzogekonw2j9:400": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:8j383vokr2z9:345": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:8j383voovyz9:500": "2026-12-01T02:35:33.966416+00:00",
+  "Wallapop:8z88yvw7ddz3:380": "2026-12-01T02:35:33.966416+00:00"
  },
  "activos": [
   {
@@ -4953,6 +4980,42 @@
    "ciudad": "Madrid",
    "distancia_km": 0.8330955035591535,
    "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Slim con Disco",
+   "precio": 460.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-disco-1329943024",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-01T02:35:33.966416+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Jaén",
+   "distancia_km": 295.3858995945965,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim (PlayStation 5)",
+   "precio": 310.5,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-1329942832",
+   "entrega": "En mano, 0 km",
+   "visto": "2026-12-01T02:35:33.966416+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.3561638455357382,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512GB",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1329941433",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-01T02:35:33.966416+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Zaragoza",
+   "distancia_km": 272.9993266889559,
+   "buen_precio": false
   }
  ],
  "fallos": {
