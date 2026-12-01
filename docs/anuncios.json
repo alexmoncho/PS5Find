@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T21:30:14+00:00",
+ "actualizado": "2026-12-01T23:17:30+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X 1TB Negra",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-negra-1330239123",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-01T23:17:11.991096+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Pontevedra",
+   "distancia_km": 467.7495904401365,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Sony PlayStation 5 Slim 1TB con disco",
