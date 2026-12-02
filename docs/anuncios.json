@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T20:59:43+00:00",
+ "actualizado": "2026-12-02T22:51:46+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1330688923",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-02T22:51:28.681358+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Ripollet",
+   "distancia_km": 505.54893091313556,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim 1TB con Lector y Mando",
@@ -1416,30 +1428,6 @@
    "url": "https://es.wallapop.com/item/ps5-pro-1328294268",
    "entrega": "Envío protegido",
    "visto": "2026-11-25T23:26:38.007383+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "San Cristóbal de La Laguna",
-   "distancia_km": 1755.116042604,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1328285194",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-25T22:29:38.389515+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "San Cristóbal de La Laguna",
-   "distancia_km": 1755.116042604,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1328266644",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-25T21:29:49.473230+00:00",
    "modelo": "PS5 Pro",
    "ciudad": "San Cristóbal de La Laguna",
    "distancia_km": 1755.116042604,
