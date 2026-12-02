@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T09:03:00+00:00",
+ "actualizado": "2026-12-02T11:47:44+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 (PS5) 1TB",
+   "precio": 395.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-1tb-1330424372",
+   "entrega": "En mano, 13 km",
+   "visto": "2026-12-02T11:47:26.891784+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Getafe",
+   "distancia_km": 13.438315025931674,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) Versión Disco CFI-1216",
