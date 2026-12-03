@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T06:17:03+00:00",
+ "actualizado": "2026-12-03T09:13:32+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro 2TB + Lector de discos.",
+   "precio": 750.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-2tb---lector-de-discos-1330681744",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-03T09:13:14.575079+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Lucena",
+   "distancia_km": 341.48101691835353,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB con lector de disco",
@@ -1300,30 +1312,6 @@
    "ciudad": "Almería",
    "distancia_km": 411.13586844684363,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1328336743",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-26T07:55:57.893498+00:00",
-   "modelo": "PS5",
-   "ciudad": "Cádiz",
-   "distancia_km": 486.7820905530215,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1328335832",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-26T07:55:57.893498+00:00",
-   "modelo": "PS5",
-   "ciudad": "Santiago de Compostela",
-   "distancia_km": 486.4582642307966,
-   "buen_precio": false
   }
  ]
 }
