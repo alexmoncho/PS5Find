@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T21:00:36+00:00",
+ "actualizado": "2026-12-03T23:12:09+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331013282",
+   "entrega": "En mano, 21 km",
+   "visto": "2026-12-03T23:11:49.191895+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Parla",
+   "distancia_km": 20.68483381459676,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 SLIM 1TB",
@@ -1287,30 +1299,6 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Las Palmas de Gran Canaria",
    "distancia_km": 1739.3222563211664,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB Negra",
-   "precio": 340.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-negra-1328626887",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-26T22:53:04.449248+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Sóller",
-   "distancia_km": 551.2805360434487,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 300.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1328608207",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-26T21:50:27.438867+00:00",
-   "modelo": "PS5",
-   "ciudad": "San Fernando",
-   "distancia_km": 1777.6243697625916,
    "buen_precio": true
   }
  ]
