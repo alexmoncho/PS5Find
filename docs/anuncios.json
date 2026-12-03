@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T16:44:15+00:00",
+ "actualizado": "2026-12-03T18:54:55+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 SLIM 1TB",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-1330953844",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-03T18:54:36.871144+00:00",
+   "modelo": "PS5",
+   "ciudad": "Almadenejos",
+   "distancia_km": 206.89455123814452,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Slim",
+   "precio": 410.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1330933931",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-03T18:54:36.871144+00:00",
+   "modelo": "PS5",
+   "ciudad": "Castellón de la Plana/Castelló de la Plana",
+   "distancia_km": 314.67989873873154,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB",
@@ -1287,30 +1311,6 @@
    "modelo": "PS5",
    "ciudad": "San Fernando",
    "distancia_km": 1777.6243697625916,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1328531160",
-   "entrega": "En mano, 13 km",
-   "visto": "2026-11-26T18:16:37.629499+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Getafe",
-   "distancia_km": 12.721420932645051,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) con lector de disco",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-de-disco-1328509551",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-11-26T17:02:07.209311+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Madrid",
-   "distancia_km": 0.7981799745510127,
    "buen_precio": true
   }
  ]
