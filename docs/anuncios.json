@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T10:05:54+00:00",
+ "actualizado": "2026-12-04T11:29:18+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
+   "precio": 380.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1331154500",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-04T11:28:59.220077+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Vigo",
+   "distancia_km": 464.4513828742546,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X Negra",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1331142496",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-04T11:28:59.220077+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "La Font d'en Carros",
+   "distancia_km": 345.6943812538244,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
@@ -1119,42 +1143,6 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Ponferrada",
    "distancia_km": 337.2174654006683,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 730.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1328739734",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T11:27:04.139423+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Elx/Elche",
-   "distancia_km": 351.98975361794777,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S 512GB",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1328738358",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T11:27:04.139423+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Cieza",
-   "distancia_km": 311.5045807289151,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB con lector",
-   "precio": 435.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1328714103",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T10:29:45.196523+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Benidorm",
-   "distancia_km": 371.0798485442053,
    "buen_precio": false
   }
  ]
