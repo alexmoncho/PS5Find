@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T21:23:24+00:00",
+ "actualizado": "2026-12-04T22:25:07+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Play Station 5 Fat",
+   "precio": 425.0,
+   "url": "https://es.wallapop.com/item/play-station-5-fat-1331356579",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-04T22:24:49.866032+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Cambeo",
+   "distancia_km": 412.9173340402225,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Pro",
@@ -1203,30 +1215,6 @@
    "modelo": "Xbox Series S",
    "ciudad": "Sant Antoni de Portmany",
    "distancia_km": 457.39323913568285,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1328927054",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T21:52:34.614382+00:00",
-   "modelo": "PS5",
-   "ciudad": "Zaragoza",
-   "distancia_km": 274.30108264633066,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) con 1 mando",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-1-mando-1328925741",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T21:52:34.614382+00:00",
-   "modelo": "PS5",
-   "ciudad": "Palencia",
-   "distancia_km": 189.94177941450826,
    "buen_precio": false
   }
  ]
