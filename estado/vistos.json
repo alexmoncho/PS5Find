@@ -5699,33 +5699,14 @@
   "Wallapop:36e5qxl3e86d:650": "2026-12-05T02:04:24.455491+00:00",
   "Wallapop:8z88y4xxklz3:580": "2026-12-05T02:04:24.455491+00:00",
   "Wallapop:qjwrmponr46o:500": "2026-12-05T02:04:24.455491+00:00",
-  "Wallapop:3zlmo1q9xpjx:320": "2026-12-05T02:04:24.455491+00:00"
+  "Wallapop:3zlmo1q9xpjx:320": "2026-12-05T02:04:24.455491+00:00",
+  "Wallapop:9jdwg2odn26k:145": "2026-12-05T03:37:04.997317+00:00",
+  "Wallapop:0j28m3p5gnjy:750": "2026-12-05T03:37:04.997317+00:00",
+  "Wallapop:qjwrmpkwmw6o:185": "2026-12-05T03:37:04.997317+00:00",
+  "Wallapop:mzn398y1r7jn:559": "2026-12-05T03:37:04.997317+00:00",
+  "Wallapop:9jdwg23yk26k:200": "2026-12-05T03:37:04.997317+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB (PlayStation 5)",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-1328954346",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T02:31:05.614858+00:00",
-   "modelo": "PS5",
-   "ciudad": "Valladolid",
-   "distancia_km": 163.06805950569586,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1328954231",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T02:31:05.614858+00:00",
-   "modelo": "PS5",
-   "ciudad": "Málaga",
-   "distancia_km": 416.48643125801857,
-   "buen_precio": false
-  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 PORTABLE",
