@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T16:19:57+00:00",
+ "actualizado": "2026-12-05T17:19:48+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,42 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim Standard 1TB",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-standard-1tb-1331606186",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T17:19:29.080248+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Córdoba",
+   "distancia_km": 297.03258905265824,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola (PS5) Slim de Disco",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-slim-de-disco-1331595520",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T17:19:29.080248+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Añorga",
+   "distancia_km": 348.39059028363454,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro (PlayStation 5 Pro) 2TB Blanca",
+   "precio": 750.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-playstation-5-pro-2tb-blanca-1331591165",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T17:19:29.080248+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Tuineje",
+   "distancia_km": 1643.5208208687927,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Playstation 5 fat digital 1tb",
