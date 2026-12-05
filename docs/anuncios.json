@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T17:19:48+00:00",
+ "actualizado": "2026-12-05T18:15:52+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola (PS5) Slim",
+   "precio": 415.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-slim-1331621607",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T18:15:34.015487+00:00",
+   "modelo": "PS5",
+   "ciudad": "Xabia/Javea",
+   "distancia_km": 377.37597309385694,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PS5 Slim (PlayStation 5)",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/consola-ps5-slim-playstation-5-1331620873",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T18:15:34.015487+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Fuengirola",
+   "distancia_km": 438.65447036777255,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim Standard 1TB",
@@ -1240,30 +1264,6 @@
    "ciudad": "Las Palmas de Gran Canaria",
    "distancia_km": 1736.9440746886137,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Blanca",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1329169014",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T17:41:30.998627+00:00",
-   "modelo": "PS5",
-   "ciudad": "Los Tomillares",
-   "distancia_km": 415.78951787221445,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Slim",
-   "precio": 395.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1329168664",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-11-28T17:41:30.998627+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 1.1273437412436185,
-   "buen_precio": false
   }
  ]
 }
