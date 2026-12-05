@@ -5675,33 +5675,19 @@
   "Wallapop:nzxe302xve62:440": "2026-12-04T23:27:23.220509+00:00",
   "Wallapop:pzpkvr05x5j3:160": "2026-12-04T23:27:23.220509+00:00",
   "Wallapop:wzyrd5259x65:750": "2026-12-04T23:27:23.220509+00:00",
-  "Wallapop:vjrelr71n8zk:350": "2026-12-04T23:27:23.220509+00:00"
+  "Wallapop:vjrelr71n8zk:350": "2026-12-04T23:27:23.220509+00:00",
+  "Wallapop:8z88y4x7glz3:740": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:mzn3985d2kjn:500": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:xzogerno3wj9:699": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:nzxe30k9vp62:700": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:8j383eng42z9:600": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:36e5qxlepy6d:750": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:vjrelr7k88zk:650": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:nz087032ge6o:620": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:mzn39851x2jn:290": "2026-12-05T00:30:07.665790+00:00",
+  "Wallapop:qjwrmpo9446o:370": "2026-12-05T00:30:07.665790+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) Digital Edition",
-   "precio": 360.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1328941723",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T23:48:55.007202+00:00",
-   "modelo": "PS5 Digital",
-   "ciudad": "Málaga",
-   "distancia_km": 415.7205122934023,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S Blanca",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1328940688",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T23:48:55.007202+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Sant Antoni de Portmany",
-   "distancia_km": 457.39323913568285,
-   "buen_precio": false
-  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) Blanca",
@@ -6853,6 +6839,18 @@
    "ciudad": "Cambeo",
    "distancia_km": 412.9173340402225,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro) 2TB",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-2tb-1331298475",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T00:30:07.665790+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Jaén",
+   "distancia_km": 295.1216951865646,
+   "buen_precio": true
   }
  ],
  "fallos": {

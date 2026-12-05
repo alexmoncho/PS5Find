@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T23:27:39+00:00",
+ "actualizado": "2026-12-05T00:30:25+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro) 2TB",
+   "precio": 620.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-2tb-1331298475",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T00:30:07.665790+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Jaén",
+   "distancia_km": 295.1216951865646,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Play Station 5 Fat",
@@ -1191,30 +1203,6 @@
    "modelo": "PS5",
    "ciudad": "Novelda",
    "distancia_km": 338.7092492677482,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) Digital Edition",
-   "precio": 360.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1328941723",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T23:48:55.007202+00:00",
-   "modelo": "PS5 Digital",
-   "ciudad": "Málaga",
-   "distancia_km": 415.7205122934023,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S Blanca",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1328940688",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-27T23:48:55.007202+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Sant Antoni de Portmany",
-   "distancia_km": 457.39323913568285,
    "buen_precio": false
   }
  ]
