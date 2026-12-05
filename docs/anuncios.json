@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T21:18:44+00:00",
+ "actualizado": "2026-12-05T22:16:42+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1263,18 +1263,6 @@
    "modelo": "PS5",
    "ciudad": "Zaragoza",
    "distancia_km": 275.1787281294813,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1329232539",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T21:41:52.275773+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Las Palmas de Gran Canaria",
-   "distancia_km": 1736.9440746886137,
    "buen_precio": true
   }
  ]
