@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T15:14:02+00:00",
+ "actualizado": "2026-12-05T16:19:57+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Playstation 5 fat digital 1tb",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/playstation-5-fat-digital-1tb-1331563405",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T16:19:39.800203+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Biel",
+   "distancia_km": 318.9709614241457,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
@@ -1216,18 +1228,6 @@
    "ciudad": "Madrid",
    "distancia_km": 1.1273437412436185,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1329130478",
-   "entrega": "En mano, 34 km",
-   "visto": "2026-11-28T15:43:24.943689+00:00",
-   "modelo": "PS5",
-   "ciudad": "Collado Villalba",
-   "distancia_km": 34.367606002234936,
-   "buen_precio": true
   }
  ]
 }
