@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T12:56:16+00:00",
+ "actualizado": "2026-12-05T14:05:43+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,42 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-pro-1331542651",
+   "entrega": "En mano, 12 km",
+   "visto": "2026-12-05T14:05:23.606417+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Getafe",
+   "distancia_km": 11.704804111937149,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro) con juegos",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-con-juegos-1331541183",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T14:05:23.606417+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Valencia",
+   "distancia_km": 302.92032752128154,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5)",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331539821",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T14:05:23.606417+00:00",
+   "modelo": "PS5",
+   "ciudad": "El Perdigon",
+   "distancia_km": 1740.8129078621,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) Slim con Disco",
@@ -1180,18 +1216,6 @@
    "ciudad": "Orísoain",
    "distancia_km": 299.84502506883257,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 630.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1329096572",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T13:36:30.602492+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Murcia",
-   "distancia_km": 348.8997066695783,
-   "buen_precio": true
   }
  ]
 }
