@@ -6176,7 +6176,28 @@
   "Wallapop:xzoge2mxk2j9:570": "2026-12-05T20:23:44.887791+00:00",
   "Wallapop:ejkm183mlqzx:450": "2026-12-05T20:23:44.887791+00:00",
   "Wallapop:v6gp8gxg456e:400": "2026-12-05T20:23:44.887791+00:00",
-  "Wallapop:p618x42n1xz5:480": "2026-12-05T20:23:44.887791+00:00"
+  "Wallapop:p618x42n1xz5:480": "2026-12-05T20:23:44.887791+00:00",
+  "Wallapop:4z48dem3dvjy:700": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:8j38341op2z9:700": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:v6gp8gwve56e:750": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:w67vq42rqw6x:600": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:w67vq42kg86x:290": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:36e5q10pmq6d:650": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:wzyrd4w42v65:750": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:p618x4w42gz5:650": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:mzn392d8lgjn:750": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:9jdwgk0gg96k:520": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:ejkm1831erzx:600": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:pj948m235o6e:120": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:w67vq4omd96x:650": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:nzxe34xkxe62:670": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:nzxe34x7r162:500": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:0j28m47xymjy:449": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:nz0874k29e6o:700": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:xzoge278x7j9:725": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:8z88ykd94dz3:425": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:v6gp8gwex26e:370": "2026-12-05T21:18:26.347927+00:00",
+  "Wallapop:3zlmo8mm52jx:420": "2026-12-05T21:18:26.347927+00:00"
  },
  "activos": [
   {
@@ -7401,6 +7422,18 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Fuengirola",
    "distancia_km": 438.65447036777255,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim con factura 1tb",
+   "precio": 449.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-con-factura-1tb-1331662535",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T21:18:26.347927+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Almería",
+   "distancia_km": 410.5134337882379,
    "buen_precio": false
   }
  ],
