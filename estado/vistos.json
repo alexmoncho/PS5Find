@@ -5704,21 +5704,16 @@
   "Wallapop:0j28m3p5gnjy:750": "2026-12-05T03:37:04.997317+00:00",
   "Wallapop:qjwrmpkwmw6o:185": "2026-12-05T03:37:04.997317+00:00",
   "Wallapop:mzn398y1r7jn:559": "2026-12-05T03:37:04.997317+00:00",
-  "Wallapop:9jdwg23yk26k:200": "2026-12-05T03:37:04.997317+00:00"
+  "Wallapop:9jdwg23yk26k:200": "2026-12-05T03:37:04.997317+00:00",
+  "Wallapop:0j28m30e3ejy:675": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:x6qqrd5vk56y:655": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:x6qqrd5qxq6y:750": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:nz0870nvy36o:180": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:8z88y4ogwrz3:650": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:xzogeryvg5j9:650": "2026-12-05T04:57:35.796490+00:00",
+  "Wallapop:ejkm1kgx71zx:650": "2026-12-05T04:57:35.796490+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 PORTABLE",
-   "precio": 200.0,
-   "url": "https://es.wallapop.com/item/ps5-portable-1328964676",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-28T04:56:15.642151+00:00",
-   "modelo": "PS5",
-   "ciudad": "Alcañiz",
-   "distancia_km": 309.2893621268796,
-   "buen_precio": true
-  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola Sony PlayStation 5 (PS5) CD",
@@ -6846,6 +6841,18 @@
    "ciudad": "Jaén",
    "distancia_km": 295.1216951865646,
    "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 pro (PS5)",
+   "precio": 655.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-1331393518",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-05T04:57:35.796490+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Logroño",
+   "distancia_km": 250.582367860054,
+   "buen_precio": false
   }
  ],
  "fallos": {
