@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T13:36:57+00:00",
+ "actualizado": "2026-12-06T14:46:10+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1240,18 +1240,6 @@
    "ciudad": "Madrid",
    "distancia_km": 0.5721135067958952,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Pro 2TB con Lector de Discos",
-   "precio": 660.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-2tb-con-lector-de-discos-1329417876",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-29T14:44:58.311499+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Arrecife",
-   "distancia_km": 1557.7577125313878,
-   "buen_precio": false
   }
  ]
 }
