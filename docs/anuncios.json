@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T12:22:05+00:00",
+ "actualizado": "2026-12-06T13:36:57+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 SLIM DISCO",
+   "precio": 401.0,
+   "url": "https://es.wallapop.com/item/camisa-de-vestir-van-heusen-beige-1331838334",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-06T13:36:40.309102+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Madrid",
+   "distancia_km": 0.9861608386729145,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Xbox Series S Blanca",
