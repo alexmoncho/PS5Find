@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:46:10+00:00",
+ "actualizado": "2026-12-06T15:42:53+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1227,18 +1227,6 @@
    "modelo": "PS5 Estándar",
    "ciudad": "San Gregorio",
    "distancia_km": 1747.8506345011915,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 SLIM DISCO",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/casco-de-moto-jet-naranja-1329423438",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-11-29T15:41:40.285932+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Madrid",
-   "distancia_km": 0.5721135067958952,
    "buen_precio": true
   }
  ]
