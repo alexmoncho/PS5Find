@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T10:29:01+00:00",
+ "actualizado": "2026-12-06T11:25:43+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S Blanca",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1331802615",
+   "entrega": "En mano, 21 km",
+   "visto": "2026-12-06T11:25:25.261699+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Parla",
+   "distancia_km": 20.808940005853906,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Xbox Series S 512 GB blanca con mando y cables",
