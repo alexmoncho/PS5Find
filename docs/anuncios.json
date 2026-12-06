@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:46:38+00:00",
+ "actualizado": "2026-12-06T21:44:38+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 (PlayStation 5) Digital Edition",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/ps5-playstation-5-digital-edition-1332026954",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-06T21:44:20.225253+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Castalla",
+   "distancia_km": 329.6356312774214,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim con Juego Completa 1tb",
