@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T18:46:00+00:00",
+ "actualizado": "2026-12-06T19:50:47+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim con Juego Completa 1tb",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-con-juego-completa-1tb-1331980536",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-06T19:50:29.607690+00:00",
+   "modelo": "PS5",
+   "ciudad": "Gijón",
+   "distancia_km": 382.8886539692712,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB",
