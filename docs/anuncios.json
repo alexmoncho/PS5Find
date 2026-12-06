@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:42:53+00:00",
+ "actualizado": "2026-12-06T16:44:08+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1203,30 +1203,6 @@
    "modelo": "PS5",
    "ciudad": "Rivas-Vaciamadrid",
    "distancia_km": 13.587176351323741,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Edición Digital 1TB",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-edicion-digital-1tb-1329444673",
-   "entrega": "En mano, 3 km",
-   "visto": "2026-11-29T16:43:15.804054+00:00",
-   "modelo": "PS5 Digital",
-   "ciudad": "Madrid",
-   "distancia_km": 3.4953954850080833,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1329443623",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-29T16:43:15.804054+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "San Gregorio",
-   "distancia_km": 1747.8506345011915,
    "buen_precio": true
   }
  ]
