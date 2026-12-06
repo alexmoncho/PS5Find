@@ -6305,7 +6305,9 @@
   "Wallapop:3zlmo8qdo2jx:650": "2026-12-06T03:54:44.525278+00:00",
   "Wallapop:xzoge25d15j9:180": "2026-12-06T03:54:44.525278+00:00",
   "Wallapop:0j28m4pg8djy:135": "2026-12-06T03:54:44.525278+00:00",
-  "Wallapop:w67vq41km86x:150": "2026-12-06T03:54:44.525278+00:00"
+  "Wallapop:w67vq41km86x:150": "2026-12-06T03:54:44.525278+00:00",
+  "Wallapop:ejkm18vow1zx:400": "2026-12-06T04:59:24.445263+00:00",
+  "Wallapop:0j28m4px3rjy:750": "2026-12-06T04:59:24.445263+00:00"
  },
  "activos": [
   {
@@ -7482,6 +7484,18 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Almería",
    "distancia_km": 410.5134337882379,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Ps5 Slim Disc",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/casco-de-moto-negro-mate-1331718071",
+   "entrega": "En mano, 0 km",
+   "visto": "2026-12-06T04:59:24.445263+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.47677673138645504,
    "buen_precio": false
   }
  ],
