@@ -6323,7 +6323,22 @@
   "Wallapop:8j38347m98z9:650": "2026-12-06T07:11:45.404183+00:00",
   "Wallapop:nz0874n9md6o:550": "2026-12-06T07:11:45.404183+00:00",
   "Wallapop:wzvgx411r4zl:515": "2026-12-06T07:11:45.404183+00:00",
-  "Wallapop:8z88ykd94dz3:415": "2026-12-06T07:11:45.404183+00:00"
+  "Wallapop:8z88ykd94dz3:415": "2026-12-06T07:11:45.404183+00:00",
+  "Wallapop:mzn3929p70jn:570": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:pj948m8vov6e:350": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:nz08747wq76o:700": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:3zlmo8o032jx:150": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:p618x4pxkxz5:590": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:e65q48x4qk6o:700": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:v6gp8gdd776e:150": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:8j383470pyz9:680": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:wzyrd4mw2565:550": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:0j28m40lxmjy:750": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:4z48dew2orjy:697": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:9jdwgkg8d46k:750": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:8j383432wyz9:235": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:pzpkv2vg7mj3:400": "2026-12-06T08:28:34.982474+00:00",
+  "Wallapop:8j38347de8z9:500": "2026-12-06T08:28:34.982474+00:00"
  },
  "activos": [
   {
@@ -7512,6 +7527,18 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 0.47677673138645504,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512 GB blanca con mando y cables",
+   "precio": 235.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512-gb-blanca-con-mando-y-cables-1331741210",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-06T08:28:34.982474+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Oropesa/Oropesa del Mar",
+   "distancia_km": 328.1202761519045,
    "buen_precio": false
   }
  ],

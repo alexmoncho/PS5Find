@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T07:12:02+00:00",
+ "actualizado": "2026-12-06T08:28:52+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512 GB blanca con mando y cables",
+   "precio": 235.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512-gb-blanca-con-mando-y-cables-1331741210",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-06T08:28:34.982474+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Oropesa/Oropesa del Mar",
+   "distancia_km": 328.1202761519045,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Ps5 Slim Disc",
