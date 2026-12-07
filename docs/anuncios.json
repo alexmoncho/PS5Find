@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T07:30:12+00:00",
+ "actualizado": "2026-12-07T09:07:59+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim 1TB con Lector",
+   "precio": 458.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1332082261",
+   "entrega": "En mano, 34 km",
+   "visto": "2026-12-07T09:07:41.909998+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Collado Villalba",
+   "distancia_km": 34.33680646663194,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola Sony PlayStation 5 1TB",

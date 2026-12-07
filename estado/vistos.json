@@ -6963,7 +6963,30 @@
   "Wallapop:0j28m8ml8ejy:139": "2026-12-07T07:29:56.516109+00:00",
   "Wallapop:p618x8xw9xz5:420": "2026-12-07T07:29:56.516109+00:00",
   "Wallapop:3zlmomo7d4jx:400": "2026-12-07T07:29:56.516109+00:00",
-  "Wallapop:nz0878xkde6o:455": "2026-12-07T07:29:56.516109+00:00"
+  "Wallapop:nz0878xkde6o:455": "2026-12-07T07:29:56.516109+00:00",
+  "Wallapop:3zlmo04qv8jx:170": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:pzpkvdynokj3:600": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:36e5q8dvl86d:150": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:8z88y5qer8z3:650": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:x6qqrvkv0o6y:630": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:v6gp8o0gn76e:724": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:9jdwg8xd5d6k:150": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:3zlmo0ev7qjx:140": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:v6gp8om9en6e:180": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:wzyrdye12x65:615": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:nz087r93m76o:750": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:xzogexkwv7j9:750": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:8j383pvod7z9:630": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:ejkm1p2wnpzx:730": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:wzvgx29v01zl:139": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:qzmm27gnkgzv:428": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:mzn39w4px7jn:680": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:3zlmo0enwpjx:500": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:wzvgx29054zl:180": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:wzvgx2900rzl:635": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:pj948ndyw06e:458": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:nz087r9wrd6o:750": "2026-12-07T09:07:41.909998+00:00",
+  "Wallapop:qzmm27glkxzv:480": "2026-12-07T09:07:41.909998+00:00"
  },
  "activos": [
   {
@@ -8116,6 +8139,18 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 0.6682149411810905,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim 1TB con Lector",
+   "precio": 458.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1332082261",
+   "entrega": "En mano, 34 km",
+   "visto": "2026-12-07T09:07:41.909998+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Collado Villalba",
+   "distancia_km": 34.33680646663194,
    "buen_precio": false
   }
  ],
