@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T18:31:49+00:00",
+ "actualizado": "2026-12-07T20:30:12+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim 1TB completa disco",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-completa-disco-1332347235",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-07T20:29:53.866749+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Albacete",
+   "distancia_km": 223.53569333520602,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB completa",
@@ -1095,30 +1107,6 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 0.8330955035591535,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1329864649",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-11-30T19:39:19.166549+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 1.192927102973168,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim 1tb",
-   "precio": 300.0,
-   "url": "https://es.wallapop.com/item/gorra-new-era-negra-1329857311",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-11-30T19:39:19.166549+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 1.008737450275319,
    "buen_precio": true
   }
  ]
