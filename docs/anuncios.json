@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T23:41:36+00:00",
+ "actualizado": "2026-12-07T01:00:33+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1180,18 +1180,6 @@
    "ciudad": "Ronda",
    "distancia_km": 427.27638667126223,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X Negra",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1329572561",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-29T23:42:04.413358+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Cartagena",
-   "distancia_km": 388.6974791287802,
-   "buen_precio": true
   }
  ]
 }
