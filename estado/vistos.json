@@ -6921,21 +6921,16 @@
   "Wallapop:x6qqrq590e6y:625": "2026-12-07T01:00:17.238759+00:00",
   "Wallapop:0j28m808drjy:600": "2026-12-07T01:00:17.238759+00:00",
   "Wallapop:nz0878n4le6o:350": "2026-12-07T01:00:17.238759+00:00",
-  "Wallapop:p618x81wlxz5:430": "2026-12-07T01:00:17.238759+00:00"
+  "Wallapop:p618x81wlxz5:430": "2026-12-07T01:00:17.238759+00:00",
+  "Wallapop:0j28m8m90djy:600": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:8j38387001z9:175": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:w67vqvm5q56x:750": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:nzxe3e1g2762:750": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:p618x8perxz5:550": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:36e5q53x0v6d:750": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:nz0878n4le6o:320": "2026-12-07T02:36:48.350285+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PS5 Slim 1TB con Lector de disco",
-   "precio": 449.0,
-   "url": "https://es.wallapop.com/item/consola-ps5-slim-1tb-con-lector-de-disco-1329577807",
-   "entrega": "Envío protegido",
-   "visto": "2026-11-30T01:04:20.447205+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Ronda",
-   "distancia_km": 427.27638667126223,
-   "buen_precio": false
-  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 (PS5) Digital Edition",
