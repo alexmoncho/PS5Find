@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T04:04:19+00:00",
+ "actualizado": "2026-12-07T05:46:12+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 1TB",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1tb-1332073880",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-07T05:45:54.551872+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.6682149411810905,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Ps5 1TB Lector de Disco",

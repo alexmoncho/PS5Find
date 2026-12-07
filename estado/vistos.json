@@ -6937,7 +6937,14 @@
   "Wallapop:8j38383ym1z9:650": "2026-12-07T04:04:00.390324+00:00",
   "Wallapop:nzxe3e1g2762:675": "2026-12-07T04:04:00.390324+00:00",
   "Wallapop:x6qqrqrd3o6y:490": "2026-12-07T04:04:00.390324+00:00",
-  "Wallapop:vjrelelrklzk:240": "2026-12-07T04:04:00.390324+00:00"
+  "Wallapop:vjrelelrklzk:240": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:mzn393972gjn:680": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:qzmm2m21mozv:420": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:nzxe3e395e62:400": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:nzxe3e39d562:250": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:nzxe3e3mrm62:650": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:nzxe3e3m4m62:344": "2026-12-07T05:45:54.551872+00:00",
+  "Wallapop:8j38383ym1z9:600": "2026-12-07T05:45:54.551872+00:00"
  },
  "activos": [
   {
@@ -8090,6 +8097,18 @@
    "modelo": "Xbox Series S",
    "ciudad": "Madrid",
    "distancia_km": 0.5058026970057995,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 1TB",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1tb-1332073880",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-07T05:45:54.551872+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 0.6682149411810905,
    "buen_precio": false
   }
  ],
