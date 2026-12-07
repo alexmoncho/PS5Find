@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T09:07:59+00:00",
+ "actualizado": "2026-12-07T10:46:02+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332137826",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-07T10:45:44.367415+00:00",
+   "modelo": "PS5",
+   "ciudad": "Barcelona",
+   "distancia_km": 505.6926052133737,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB con Lector",
