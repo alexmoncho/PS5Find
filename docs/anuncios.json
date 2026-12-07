@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T17:29:34+00:00",
+ "actualizado": "2026-12-07T18:31:49+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim 1TB completa",
+   "precio": 410.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-completa-1332305293",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-07T18:31:30.949560+00:00",
+   "modelo": "PS5",
+   "ciudad": "Badajoz",
+   "distancia_km": 326.8260316740934,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 (PS5) Negra con Disco y Mando",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/playstation-5-ps5-negra-con-disco-y-mando-1332295375",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-07T18:31:30.949560+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Madrid",
+   "distancia_km": 1.0183879218935188,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim Disco + 2 Mandos y Cascos",
@@ -1095,18 +1119,6 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 1.008737450275319,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Digital Edition",
-   "precio": 370.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-digital-edition-1329834370",
-   "entrega": "En mano, 17 km",
-   "visto": "2026-11-30T18:26:48.814468+00:00",
-   "modelo": "PS5 Digital",
-   "ciudad": "Fuenlabrada",
-   "distancia_km": 16.982233429729572,
    "buen_precio": true
   }
  ]
