@@ -6928,7 +6928,16 @@
   "Wallapop:nzxe3e1g2762:750": "2026-12-07T02:36:48.350285+00:00",
   "Wallapop:p618x8perxz5:550": "2026-12-07T02:36:48.350285+00:00",
   "Wallapop:36e5q53x0v6d:750": "2026-12-07T02:36:48.350285+00:00",
-  "Wallapop:nz0878n4le6o:320": "2026-12-07T02:36:48.350285+00:00"
+  "Wallapop:nz0878n4le6o:320": "2026-12-07T02:36:48.350285+00:00",
+  "Wallapop:36e5q5qp5y6d:375": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:xzogegex4lj9:650": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:qzmm2m2m1lzv:150": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:9jdwgwg2o46k:750": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:vjrelelrq9zk:750": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:8j38383ym1z9:650": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:nzxe3e1g2762:675": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:x6qqrqrd3o6y:490": "2026-12-07T04:04:00.390324+00:00",
+  "Wallapop:vjrelelrklzk:240": "2026-12-07T04:04:00.390324+00:00"
  },
  "activos": [
   {
@@ -8057,6 +8066,30 @@
    "modelo": "PS5",
    "ciudad": "Murcia",
    "distancia_km": 350.1800350849521,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Ps5 1TB Lector de Disco",
+   "precio": 375.0,
+   "url": "https://es.wallapop.com/item/raqueta-de-padel-vibor-a-black-mamba-1332071587",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-07T04:04:00.390324+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Zaragoza",
+   "distancia_km": 275.2229532086589,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S Blanca",
+   "precio": 240.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1332069167",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-07T04:04:00.390324+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Madrid",
+   "distancia_km": 0.5058026970057995,
    "buen_precio": false
   }
  ],
