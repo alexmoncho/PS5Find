@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T10:32:35+00:00",
+ "actualizado": "2026-12-08T11:58:29+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
+   "precio": 440.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1332513605",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T11:58:10.816916+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Tarragona",
+   "distancia_km": 424.005592472646,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1332401903",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T11:58:10.816916+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Girona",
+   "distancia_km": 572.8504251799096,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro (PS5 Pro)",
