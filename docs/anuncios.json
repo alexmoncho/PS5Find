@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T11:58:29+00:00",
+ "actualizado": "2026-12-08T13:19:29+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Slim",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1332561731",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T13:19:10.167177+00:00",
+   "modelo": "PS5",
+   "ciudad": "Barcelona",
+   "distancia_km": 505.5034843822547,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 700.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1332554501",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T13:19:10.167177+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Don Benito",
+   "distancia_km": 246.0411271768968,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
@@ -1072,42 +1096,6 @@
    "ciudad": "Madrid",
    "distancia_km": 2.522800060361068,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1330072320",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T12:45:33.829692+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Salamanca",
-   "distancia_km": 176.0380037220037,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Slim con Disco",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-disco-1330071378",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T12:45:33.829692+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Castellón de la Plana/Castelló de la Plana",
-   "distancia_km": 315.6463512317614,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB",
-   "precio": 430.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1330063555",
-   "entrega": "En mano, 2 km",
-   "visto": "2026-12-01T12:45:33.829692+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Madrid",
-   "distancia_km": 2.4329598034912308,
-   "buen_precio": false
   }
  ]
 }
