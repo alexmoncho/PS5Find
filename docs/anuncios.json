@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T09:04:30+00:00",
+ "actualizado": "2026-12-08T10:32:35+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1083,18 +1083,6 @@
    "modelo": "Xbox Series X",
    "ciudad": "Madrid",
    "distancia_km": 2.4329598034912308,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) Digital Edition",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-digital-edition-1330011040",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T10:10:49.420534+00:00",
-   "modelo": "PS5 Digital",
-   "ciudad": "Albacete",
-   "distancia_km": 224.41666467826067,
    "buen_precio": false
   }
  ]
