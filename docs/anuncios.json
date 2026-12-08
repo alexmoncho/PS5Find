@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T23:58:15+00:00",
+ "actualizado": "2026-12-08T01:12:52+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 pro",
+   "precio": 579.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1332390474",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T01:12:35.154561+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1739.283030199479,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Pro",
@@ -1120,18 +1132,6 @@
    "ciudad": "Zaragoza",
    "distancia_km": 272.9993266889559,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB (PlayStation 5)",
-   "precio": 311.15,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-1329925149",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-01T00:22:43.012431+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.8330955035591535,
-   "buen_precio": true
   }
  ]
 }
