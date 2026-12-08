@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T14:41:32+00:00",
+ "actualizado": "2026-12-08T15:58:54+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Ps5 Slim Disc",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/gorra-con-estampado-y-visera-negra-1332614327",
+   "entrega": "En mano, 2 km",
+   "visto": "2026-12-08T15:58:36.077613+00:00",
+   "modelo": "PS5",
+   "ciudad": "Madrid",
+   "distancia_km": 1.9867784524395384,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Sony PlayStation 5 (PS5)",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1332611892",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T15:58:36.077613+00:00",
+   "modelo": "PS5",
+   "ciudad": "Cañaveras",
+   "distancia_km": 110.97138649298975,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) con lector",
