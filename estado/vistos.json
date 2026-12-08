@@ -7552,7 +7552,18 @@
   "Wallapop:wzvgx2wv7rzl:140": "2026-12-08T03:58:24.661784+00:00",
   "Wallapop:w67vqx9epy6x:300": "2026-12-08T03:58:24.661784+00:00",
   "Wallapop:wzvgx2xe4dzl:150": "2026-12-08T05:08:03.022275+00:00",
-  "Wallapop:p618x5x255z5:280": "2026-12-08T05:08:03.022275+00:00"
+  "Wallapop:p618x5x255z5:280": "2026-12-08T05:08:03.022275+00:00",
+  "Wallapop:36e5q8q20y6d:450": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:p618x5xn35z5:750": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:vjrel4l0exzk:250": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:pj948n89r06e:550": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:qzmm272ddxzv:570": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:pzpkvdvee5j3:670": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:xzogexe4wwj9:580": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:qjwrm2mwq46o:690": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:mzn39w91y7jn:750": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:wzyrdydwxp65:425": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:p618x5x255z5:270": "2026-12-08T06:27:16.269898+00:00"
  },
  "activos": [
   {
@@ -8598,6 +8609,18 @@
    "ciudad": "Las Palmas de Gran Canaria",
    "distancia_km": 1739.283030199479,
    "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Sony PlayStation 5 Pro 2TB",
+   "precio": 670.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-2tb-1332408802",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T06:27:16.269898+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Yecla",
+   "distancia_km": 298.5723168122073,
+   "buen_precio": false
   }
  ],
  "fallos": {
