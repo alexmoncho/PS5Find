@@ -7550,21 +7550,11 @@
   "Wallapop:nz087r72976o:620": "2026-12-08T03:58:24.661784+00:00",
   "Wallapop:nzxe3r3qle62:700": "2026-12-08T03:58:24.661784+00:00",
   "Wallapop:wzvgx2wv7rzl:140": "2026-12-08T03:58:24.661784+00:00",
-  "Wallapop:w67vqx9epy6x:300": "2026-12-08T03:58:24.661784+00:00"
+  "Wallapop:w67vqx9epy6x:300": "2026-12-08T03:58:24.661784+00:00",
+  "Wallapop:wzvgx2xe4dzl:150": "2026-12-08T05:08:03.022275+00:00",
+  "Wallapop:p618x5x255z5:280": "2026-12-08T05:08:03.022275+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim 1TB",
-   "precio": 315.2,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1329925571",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T04:57:28.778938+00:00",
-   "modelo": "PS5",
-   "ciudad": "El Aeroport del Prat",
-   "distancia_km": 496.1102294025646,
-   "buen_precio": true
-  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T03:58:41+00:00",
+ "actualizado": "2026-12-08T05:08:18+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1084,18 +1084,6 @@
    "ciudad": "Santander",
    "distancia_km": 339.4514337725451,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim 1TB",
-   "precio": 315.2,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-slim-1329925571",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T04:57:28.778938+00:00",
-   "modelo": "PS5",
-   "ciudad": "El Aeroport del Prat",
-   "distancia_km": 496.1102294025646,
-   "buen_precio": true
   }
  ]
 }
