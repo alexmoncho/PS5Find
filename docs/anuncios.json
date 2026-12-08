@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T17:12:01+00:00",
+ "actualizado": "2026-12-08T18:18:52+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim 1TB",
+   "precio": 460.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1332665138",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T18:18:34.871463+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Valladolid",
+   "distancia_km": 161.82863665583076,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Ps5 Slim Disc",
@@ -1131,30 +1143,6 @@
    "modelo": "Xbox Series X",
    "ciudad": "Pontevedra",
    "distancia_km": 467.7495904401365,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 Slim 1TB con disco",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-slim-1tb-1330164732",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T17:18:13.757298+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Donostia-San Sebastián",
-   "distancia_km": 352.9648463006572,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB con 2 mandos",
-   "precio": 330.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-con-2-mandos-1330164480",
-   "entrega": "En mano, 3 km",
-   "visto": "2026-12-01T17:18:13.757298+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Madrid",
-   "distancia_km": 2.522800060361068,
    "buen_precio": true
   }
  ]
