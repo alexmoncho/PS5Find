@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T19:36:24+00:00",
+ "actualizado": "2026-12-08T20:51:56+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S con Mando Azul",
+   "precio": 185.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-con-mando-azul-1332730137",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T20:51:37.075772+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Huesca",
+   "distancia_km": 334.8764658072411,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512GB SSD",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-ssd-1332749732",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-08T20:51:37.075772+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "A Coruña",
+   "distancia_km": 508.5961778329733,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB",
