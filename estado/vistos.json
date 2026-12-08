@@ -7563,21 +7563,30 @@
   "Wallapop:qjwrm2mwq46o:690": "2026-12-08T06:27:16.269898+00:00",
   "Wallapop:mzn39w91y7jn:750": "2026-12-08T06:27:16.269898+00:00",
   "Wallapop:wzyrdydwxp65:425": "2026-12-08T06:27:16.269898+00:00",
-  "Wallapop:p618x5x255z5:270": "2026-12-08T06:27:16.269898+00:00"
+  "Wallapop:p618x5x255z5:270": "2026-12-08T06:27:16.269898+00:00",
+  "Wallapop:nzxe3wd83162:750": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:nz087w9le36o:450": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:w67vq78l976x:400": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:8j3835vl2lz9:700": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:9jdwgndre96k:150": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:3zlmokepopjx:200": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:pj948xd0om6e:700": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:xzoge3konlj9:700": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:v6gp87mn3m6e:675": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:8z88ywv91dz3:600": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:36e5qp9v9v6d:750": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:3zlmoked7njx:700": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:mzn39o4o77jn:600": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:e65q4pmp7p6o:560": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:9jdwgndwkl6k:209": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:8z88ywv811z3:140": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:w67vq78yr56x:209": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:mzn39o4lg2jn:209": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:qzmm2ogg3lzv:725": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:nz087r7n036o:310": "2026-12-08T07:57:00.005685+00:00",
+  "Wallapop:e65q474xmp6o:300": "2026-12-08T07:57:00.005685+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1329959571",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-01T07:17:28.418348+00:00",
-   "modelo": "PS5",
-   "ciudad": "Santander",
-   "distancia_km": 339.4514337725451,
-   "buen_precio": false
-  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 (PS5) Digital Edition",
@@ -8621,6 +8630,18 @@
    "ciudad": "Yecla",
    "distancia_km": 298.5723168122073,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro (PS5 Pro)",
+   "precio": 560.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1332417200",
+   "entrega": "En mano, 0 km",
+   "visto": "2026-12-08T07:57:00.005685+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Madrid",
+   "distancia_km": 0.13707116832588426,
+   "buen_precio": true
   }
  ],
  "fallos": {
