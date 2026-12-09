@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T10:45:41+00:00",
+ "actualizado": "2026-12-09T12:33:08+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,42 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
+   "precio": 650.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-pro-1332907176",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T12:32:49.037523+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Valladolid",
+   "distancia_km": 161.9477796169635,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1332902288",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T12:32:49.037523+00:00",
+   "modelo": "PS5",
+   "ciudad": "Rubí",
+   "distancia_km": 495.0492175559926,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Digital Edition con mando",
+   "precio": 370.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-con-mando-1332896419",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T12:32:49.037523+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Barcelona",
+   "distancia_km": 504.5145248578266,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
@@ -1239,18 +1275,6 @@
    "modelo": "PS5 Pro",
    "ciudad": "Madrid",
    "distancia_km": 0.9938793298666441,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) 1TB",
-   "precio": 395.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-1tb-1330424372",
-   "entrega": "En mano, 13 km",
-   "visto": "2026-12-02T11:47:26.891784+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Getafe",
-   "distancia_km": 13.438315025931674,
    "buen_precio": true
   }
  ]
