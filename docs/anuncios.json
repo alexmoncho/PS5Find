@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T18:17:10+00:00",
+ "actualizado": "2026-12-09T19:39:17+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -1216,54 +1216,6 @@
    "ciudad": "Ripollet",
    "distancia_km": 505.54893091313556,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB con Lector y Mando",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-y-mando-1330622313",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-02T18:52:38.142008+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Madrid",
-   "distancia_km": 0.8686102855616296,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro (PS5) 2TB",
-   "precio": 750.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-2tb-1330618645",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-02T18:52:38.142008+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Logroño",
-   "distancia_km": 250.07899299346178,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB + 2 mandos + 4 juegos",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1330608810",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-02T18:52:38.142008+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Arrecife",
-   "distancia_km": 1557.6937626835513,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X Negra",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1330590002",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-02T18:52:38.142008+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Malgrat de mar",
-   "distancia_km": 558.5070537386307,
-   "buen_precio": true
   }
  ]
 }
