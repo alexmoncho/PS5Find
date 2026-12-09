@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T12:33:08+00:00",
+ "actualizado": "2026-12-09T14:54:32+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Slim con Disco",
+   "precio": 449.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-con-disco-1332946894",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T14:54:14.884270+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Pamplona/Iruña",
+   "distancia_km": 317.6159718285186,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
@@ -1263,18 +1275,6 @@
    "modelo": "PS5",
    "ciudad": "Sant Vicent del Raspeig",
    "distancia_km": 353.7947269960633,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 500.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1330488598",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-02T14:02:23.467577+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Madrid",
-   "distancia_km": 0.9938793298666441,
    "buen_precio": true
   }
  ]
