@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T01:18:42+00:00",
+ "actualizado": "2026-12-09T02:41:04+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 SLIM1 TB",
+   "precio": 415.0,
+   "url": "https://es.wallapop.com/item/raqueta-de-padel-wingpadel-air-attack-1332806039",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T02:40:46.969273+00:00",
+   "modelo": "PS5",
+   "ciudad": "Monturque",
+   "distancia_km": 337.1810582243176,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Xbox Series S 512GB",
