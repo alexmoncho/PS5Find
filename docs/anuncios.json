@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T22:39:05+00:00",
+ "actualizado": "2026-12-09T23:58:35+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim 1TB (PlayStation 5)",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-1333105003",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T23:58:17.279114+00:00",
+   "modelo": "PS5",
+   "ciudad": "Fuengirola",
+   "distancia_km": 436.94047077094774,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Digital Edition 846G",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/playstation-5-digital-edition-846g-1333103786",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T23:58:17.279114+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Sevilla",
+   "distancia_km": 391.0208949736289,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 (PlayStation 5) 1TB",
@@ -1239,18 +1263,6 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Burgos",
    "distancia_km": 216.22280958447828,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1330688923",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-02T22:51:28.681358+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Ripollet",
-   "distancia_km": 505.54893091313556,
    "buen_precio": false
   }
  ]
