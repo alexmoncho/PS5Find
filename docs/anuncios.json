@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T02:41:04+00:00",
+ "actualizado": "2026-12-09T04:25:36+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim",
+   "precio": 417.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1332807906",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T04:25:17.553118+00:00",
+   "modelo": "PS5",
+   "ciudad": "Murcia",
+   "distancia_km": 349.10371468419294,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1332807514",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T04:25:17.553118+00:00",
+   "modelo": "PS5",
+   "ciudad": "Vilatenim",
+   "distancia_km": 595.12070510961,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 SLIM1 TB",

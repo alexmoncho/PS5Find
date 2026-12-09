@@ -8190,7 +8190,16 @@
   "Wallapop:9jdwge2xe26k:600": "2026-12-09T02:40:46.969273+00:00",
   "Wallapop:4z48dq1ogvjy:650": "2026-12-09T02:40:46.969273+00:00",
   "Wallapop:pj948vg9l26e:120": "2026-12-09T02:40:46.969273+00:00",
-  "Wallapop:qzmm2p3qk1zv:395": "2026-12-09T02:40:46.969273+00:00"
+  "Wallapop:qzmm2p3qk1zv:395": "2026-12-09T02:40:46.969273+00:00",
+  "Wallapop:nz087y0pwv6o:135": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:qzmm2pyx4yzv:660": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:36e5qexkdv6d:451": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:nzxe3q0pp762:417": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:4z48dq12wrjy:300": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:v6gp8e23w76e:565": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:p618xqym2gz5:680": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:qzmm2py1e1zv:550": "2026-12-09T04:25:17.553118+00:00",
+  "Wallapop:ejkm15krgyzx:450": "2026-12-09T04:25:17.553118+00:00"
  },
  "activos": [
   {
@@ -9356,6 +9365,30 @@
    "ciudad": "Monturque",
    "distancia_km": 337.1810582243176,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim",
+   "precio": 417.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-1332807906",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T04:25:17.553118+00:00",
+   "modelo": "PS5",
+   "ciudad": "Murcia",
+   "distancia_km": 349.10371468419294,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1332807514",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T04:25:17.553118+00:00",
+   "modelo": "PS5",
+   "ciudad": "Vilatenim",
+   "distancia_km": 595.12070510961,
+   "buen_precio": true
   }
  ],
  "fallos": {
