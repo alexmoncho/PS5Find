@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T23:57:19+00:00",
+ "actualizado": "2026-12-09T01:18:42+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512GB",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1332793199",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T01:18:24.877808+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Estrada de Reza",
+   "distancia_km": 407.85275198102187,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim con 2 mandos completa 1tb",

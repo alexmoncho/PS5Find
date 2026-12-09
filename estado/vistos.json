@@ -8166,7 +8166,21 @@
   "Wallapop:ejkm1e12wqzx:550": "2026-12-08T23:57:03.901213+00:00",
   "Wallapop:e65q493pmm6o:400": "2026-12-08T23:57:03.901213+00:00",
   "Wallapop:qjwrmqd2dq6o:400": "2026-12-08T23:57:03.901213+00:00",
-  "Wallapop:qjwrmqdy2k6o:390": "2026-12-08T23:57:03.901213+00:00"
+  "Wallapop:qjwrmqdy2k6o:390": "2026-12-08T23:57:03.901213+00:00",
+  "Wallapop:8j383rx7xyz9:699": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:8z88y2gd01z3:650": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:nzxe3qyxnp62:600": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:qzmm2p3xoozv:700": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:vjrel19354zk:720": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:qjwrmqdgqq6o:647": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:wzvgxqldy7zl:600": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:w67vqkg9ww6x:700": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:0j28mqrkvrjy:185": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:36e5qenvwk6d:300": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:nz087yv2576o:720": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:v6gp8e1k056e:600": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:nz087yv1g76o:250": "2026-12-09T01:18:24.877808+00:00",
+  "Wallapop:p618xq7e0xz5:600": "2026-12-09T01:18:24.877808+00:00"
  },
  "activos": [
   {
@@ -9307,6 +9321,18 @@
    "modelo": "PS5",
    "ciudad": "Burgos",
    "distancia_km": 214.20281515962762,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512GB",
+   "precio": 250.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1332793199",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-09T01:18:24.877808+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Estrada de Reza",
+   "distancia_km": 407.85275198102187,
    "buen_precio": false
   }
  ],
