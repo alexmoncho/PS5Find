@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T13:39:43+00:00",
+ "actualizado": "2026-12-10T15:41:11+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1217,42 +1217,6 @@
    "modelo": "PS5 Pro",
    "ciudad": "Pedro Muñoz",
    "distancia_km": 129.28250199871565,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Play Station 5 slim de disco",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/rascador-para-gatos-con-cueva-y-hamaca-1330851597",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T14:02:35.954784+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Sevilla",
-   "distancia_km": 390.45291007848,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 (PlayStation 5) Slim con lector de disco",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/ps5-playstation-5-slim-con-lector-de-disco-1330850205",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T14:02:35.954784+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Murcia",
-   "distancia_km": 350.5317388240681,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X",
-   "precio": 430.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1330682295",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T14:02:35.954784+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Albatera",
-   "distancia_km": 347.43025405111837,
    "buen_precio": false
   }
  ]
