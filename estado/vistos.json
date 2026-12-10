@@ -8845,18 +8845,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 Pro (PS5 Pro)",
-   "precio": 750.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-pro-ps5-pro-1330818421",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T11:55:10.365291+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Logroño",
-   "distancia_km": 250.1605005940679,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Play Station 5 slim de disco",
    "precio": 390.0,
    "url": "https://es.wallapop.com/item/rascador-para-gatos-con-cueva-y-hamaca-1330851597",
@@ -10069,7 +10057,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 2,
   "cex": 0,
   "ebay": 0
  }
