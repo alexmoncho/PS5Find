@@ -8946,18 +8946,6 @@
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331013282",
-   "entrega": "En mano, 21 km",
-   "visto": "2026-12-03T23:11:49.191895+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Parla",
-   "distancia_km": 20.68483381459676,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
    "precio": 350.0,
    "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331043972",
    "entrega": "Envío protegido",
@@ -10085,7 +10073,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 2,
+  "wallapop": 3,
   "cex": 0,
   "ebay": 0
  }
