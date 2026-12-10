@@ -8945,30 +8945,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 SLIM 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-1330953844",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T18:54:36.871144+00:00",
-   "modelo": "PS5",
-   "ciudad": "Almadenejos",
-   "distancia_km": 206.89455123814452,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Slim",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1330933931",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-03T18:54:36.871144+00:00",
-   "modelo": "PS5",
-   "ciudad": "Castellón de la Plana/Castelló de la Plana",
-   "distancia_km": 314.67989873873154,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5)",
    "precio": 420.0,
    "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331013282",
@@ -10109,7 +10085,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 0,
+  "wallapop": 1,
   "cex": 0,
   "ebay": 0
  }
