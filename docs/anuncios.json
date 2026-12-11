@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T12:22:06+00:00",
+ "actualizado": "2026-12-11T14:16:08+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1098,66 +1098,6 @@
    "ciudad": "Cáceres",
    "distancia_km": 250.62019612245817,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5)",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-1331192396",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T12:40:15.351088+00:00",
-   "modelo": "PS5",
-   "ciudad": "Burgos",
-   "distancia_km": 214.28538739538462,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5) 1TB",
-   "precio": 370.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-1tb-1331189883",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T12:40:15.351088+00:00",
-   "modelo": "PS5",
-   "ciudad": "Sevilla",
-   "distancia_km": 391.14128743519075,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Disco",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-disco-1331188802",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T12:40:15.351088+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Cádiz",
-   "distancia_km": 488.0518409546697,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB con Lector y 2 Mandos",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-lector-y-2-mandos-1331188412",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T12:40:15.351088+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Murcia",
-   "distancia_km": 348.9502871402401,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB (PlayStation 5) con 2 mandos",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-playstation-5-con-2-mandos-1331187947",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T12:40:15.351088+00:00",
-   "modelo": "PS5",
-   "ciudad": "Zaragoza",
-   "distancia_km": 273.7859439764401,
-   "buen_precio": false
   }
  ]
 }
