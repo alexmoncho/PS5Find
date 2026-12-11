@@ -9040,18 +9040,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB con factura 1TB",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-factura-1tb-1331329095",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T20:23:40.722887+00:00",
-   "modelo": "PS5",
-   "ciudad": "Granada",
-   "distancia_km": 359.9086607483853,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 Pro",
    "precio": 629.0,
    "url": "https://es.wallapop.com/item/ps5-pro-1331262051",
@@ -10024,7 +10012,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 7,
+  "wallapop": 8,
   "cex": 0,
   "ebay": 0
  }
