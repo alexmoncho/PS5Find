@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T20:47:00+00:00",
+ "actualizado": "2026-12-11T22:00:50+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1002,18 +1002,6 @@
    "ciudad": "Cambeo",
    "distancia_km": 412.9173340402225,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1331262051",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T21:23:06.617469+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Las Palmas de Gran Canaria",
-   "distancia_km": 1737.0785032890046,
-   "buen_precio": true
   }
  ]
 }

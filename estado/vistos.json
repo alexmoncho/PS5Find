@@ -9040,18 +9040,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1331262051",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T21:23:06.617469+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Las Palmas de Gran Canaria",
-   "distancia_km": 1737.0785032890046,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Play Station 5 Fat",
    "precio": 425.0,
    "url": "https://es.wallapop.com/item/play-station-5-fat-1331356579",
@@ -10012,7 +10000,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 8,
+  "wallapop": 9,
   "cex": 0,
   "ebay": 0
  }
