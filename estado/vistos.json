@@ -9040,54 +9040,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 620.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1331272954",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T16:57:18.526103+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Comillas",
-   "distancia_km": 334.1517440909005,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB completa",
-   "precio": 419.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-completa-1331272121",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T16:57:18.526103+00:00",
-   "modelo": "PS5",
-   "ciudad": "Granada",
-   "distancia_km": 359.9086607483853,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim Disc",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/casco-de-equitacion-negro-1331261996",
-   "entrega": "En mano, 3 km",
-   "visto": "2026-12-04T16:57:18.526103+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 3.184668040185504,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1331267526",
-   "entrega": "En mano, 16 km",
-   "visto": "2026-12-04T16:57:18.526103+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "San Sebastián de Los Reyes",
-   "distancia_km": 16.175846423468965,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 SLIM 1TB",
    "precio": 420.0,
    "url": "https://es.wallapop.com/item/ps5-slim-1tb-1331285962",
@@ -10084,7 +10036,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 5,
+  "wallapop": 6,
   "cex": 0,
   "ebay": 0
  }
