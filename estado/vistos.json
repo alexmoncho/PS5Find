@@ -9040,18 +9040,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Play Station 5 Fat",
-   "precio": 425.0,
-   "url": "https://es.wallapop.com/item/play-station-5-fat-1331356579",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T22:24:49.866032+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Cambeo",
-   "distancia_km": 412.9173340402225,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro (PS5 Pro) 2TB",
    "precio": 620.0,
    "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-2tb-1331298475",
@@ -10000,7 +9988,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 9,
+  "wallapop": 10,
   "cex": 0,
   "ebay": 0
  }
