@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T14:16:08+00:00",
+ "actualizado": "2026-12-11T15:59:36+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1085,18 +1085,6 @@
    "modelo": "Xbox Series X",
    "ciudad": "San Sebastián de Los Reyes",
    "distancia_km": 16.175846423468965,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Pro (PS5 Pro)",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-pro-1331207928",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T15:36:24.143050+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Cáceres",
-   "distancia_km": 250.62019612245817,
    "buen_precio": true
   }
  ]
