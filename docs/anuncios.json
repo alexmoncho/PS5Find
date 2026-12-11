@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T10:39:52+00:00",
+ "actualizado": "2026-12-11T12:22:06+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1157,30 +1157,6 @@
    "modelo": "PS5",
    "ciudad": "Zaragoza",
    "distancia_km": 273.7859439764401,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1331154500",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T11:28:59.220077+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Vigo",
-   "distancia_km": 464.4513828742546,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X Negra",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1331142496",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T11:28:59.220077+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "La Font d'en Carros",
-   "distancia_km": 345.6943812538244,
    "buen_precio": false
   }
  ]
