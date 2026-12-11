@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T08:55:12+00:00",
+ "actualizado": "2026-12-11T10:39:52+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -1182,18 +1182,6 @@
    "ciudad": "La Font d'en Carros",
    "distancia_km": 345.6943812538244,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5) con lector de disco",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-lector-de-disco-1331114317",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-04T10:05:36.991981+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Tarragona",
-   "distancia_km": 423.2478774214556,
-   "buen_precio": true
   }
  ]
 }
