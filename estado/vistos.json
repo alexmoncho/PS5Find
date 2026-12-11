@@ -9016,7 +9016,26 @@
   "Wallapop:mzn39p4492jn:550": "2026-12-11T04:37:48.561635+00:00",
   "Wallapop:wzyrdod70x65:420": "2026-12-11T04:37:48.561635+00:00",
   "Wallapop:mzn39erg9gjn:400": "2026-12-11T04:37:48.561635+00:00",
-  "Wallapop:pzpkv5l8q4j3:300": "2026-12-11T04:37:48.561635+00:00"
+  "Wallapop:pzpkv5l8q4j3:300": "2026-12-11T04:37:48.561635+00:00",
+  "Wallapop:36e5qv18ny6d:470": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:w67vqe4v586x:700": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:vjrelxqre4zk:500": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:pzpkv72ylkj3:650": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:v6gp8vg0o76e:415": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:9jdwgvkdol6k:550": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:v6gp8v28ll6e:520": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:8j383gendlz9:170": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:p618xdywg2z5:320": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:8j383ge152z9:700": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:nz087d03pd6o:480": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:ejkm1rknlqzx:490": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:36e5qvdwk86d:465": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:p618xd497gz5:740": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:w67vqey0o96x:424": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:nz087d0epr6o:175": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:pzpkv7r0klj3:420": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:qjwrm94yve6o:220": "2026-12-11T06:35:27.412280+00:00",
+  "Wallapop:qjwrm9pm0q6o:300": "2026-12-11T06:35:27.412280+00:00"
  },
  "activos": [
   {
@@ -10157,6 +10176,18 @@
    "modelo": "Xbox Series X",
    "ciudad": "Móstoles",
    "distancia_km": 16.54700056166824,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Slim",
+   "precio": 415.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1333477616",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-11T06:35:27.412280+00:00",
+   "modelo": "PS5",
+   "ciudad": "Teruel",
+   "distancia_km": 220.74244208389413,
    "buen_precio": false
   }
  ],
