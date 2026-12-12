@@ -9321,18 +9321,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim con factura 1tb",
-   "precio": 449.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-con-factura-1tb-1331662535",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T21:18:26.347927+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Almería",
-   "distancia_km": 410.5134337882379,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Ps5 Slim Disc",
    "precio": 400.0,
    "url": "https://es.wallapop.com/item/casco-de-moto-negro-mate-1331718071",
@@ -10113,7 +10101,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 2,
+  "wallapop": 3,
   "cex": 0,
   "ebay": 0
  }
