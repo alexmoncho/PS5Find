@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-12T04:58:44+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-12T06:30:55+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Slim Digital 1TB",
+   "precio": 385.0,
+   "url": "https://es.wallapop.com/item/playstation-5-slim-digital-1tb-1333775298",
+   "entrega": "En mano, 5 km",
+   "visto": "2026-12-12T06:30:36.236013+00:00",
+   "modelo": "PS5 Digital",
+   "ciudad": "Madrid",
+   "distancia_km": 4.520026447813215,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X Negra",
+   "precio": 419.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1333627473",
+   "entrega": "En mano, 12 km",
+   "visto": "2026-12-12T06:30:36.236013+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Leganés",
+   "distancia_km": 12.45854904241066,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 Slim",
