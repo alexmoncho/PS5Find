@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T01:22:44+00:00",
+ "actualizado": "2026-12-12T03:05:03+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -966,18 +966,6 @@
    "ciudad": "Logroño",
    "distancia_km": 250.582367860054,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 550.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1331380887",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T02:04:24.455491+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Jaén",
-   "distancia_km": 295.1216951865646,
-   "buen_precio": true
   }
  ]
 }
