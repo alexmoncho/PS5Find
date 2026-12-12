@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T14:44:17+00:00",
+ "actualizado": "2026-12-12T15:58:29+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -882,30 +882,6 @@
    "ciudad": "Biel",
    "distancia_km": 318.9709614241457,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 315.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1331565047",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T15:13:43.744717+00:00",
-   "modelo": "PS5",
-   "ciudad": "Fabraquer",
-   "distancia_km": 361.09169473198415,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 pro (PS5) con 2 Mandos",
-   "precio": 650.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-con-2-mandos-1331560186",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T15:13:43.744717+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Cuéllar",
-   "distancia_km": 121.33260698850306,
-   "buen_precio": true
   }
  ]
 }
