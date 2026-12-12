@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-12T08:45:12+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-12T10:17:09+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -966,18 +964,6 @@
    "ciudad": "Valladolid",
    "distancia_km": 162.18274850961575,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Slim con Disco",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-con-disco-1331455966",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T09:51:51.377586+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Elx/Elche",
-   "distancia_km": 352.74262679811795,
-   "buen_precio": true
   }
  ]
 }
