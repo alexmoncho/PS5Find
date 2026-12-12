@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T03:05:03+00:00",
+ "actualizado": "2026-12-12T04:58:44+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -954,18 +954,6 @@
    "ciudad": "Elx/Elche",
    "distancia_km": 352.74262679811795,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 pro (PS5)",
-   "precio": 655.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-pro-ps5-1331393518",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-05T04:57:35.796490+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Logroño",
-   "distancia_km": 250.582367860054,
-   "buen_precio": false
   }
  ]
 }
