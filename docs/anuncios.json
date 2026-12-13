@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T16:34:08+00:00",
+ "actualizado": "2026-12-13T17:59:35+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -762,18 +762,6 @@
    "ciudad": "Gijón",
    "distancia_km": 382.8886539692712,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1331929778",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-06T17:42:16.783235+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Valladolid",
-   "distancia_km": 162.07711386512182,
-   "buen_precio": true
   }
  ]
 }
