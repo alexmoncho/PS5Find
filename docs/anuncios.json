@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T04:45:29+00:00",
+ "actualizado": "2026-12-13T07:00:20+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -809,18 +809,6 @@
    "modelo": "Xbox Series S",
    "ciudad": "Oropesa/Oropesa del Mar",
    "distancia_km": 328.1202761519045,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim Disc",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/casco-de-moto-negro-mate-1331718071",
-   "entrega": "En mano, 0 km",
-   "visto": "2026-12-06T04:59:24.445263+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.47677673138645504,
    "buen_precio": false
   }
  ]
