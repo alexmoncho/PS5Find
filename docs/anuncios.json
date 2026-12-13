@@ -1,6 +1,8 @@
 {
- "actualizado": "2026-12-13T10:54:43+00:00",
- "portales_con_error": [],
+ "actualizado": "2026-12-13T12:00:46+00:00",
+ "portales_con_error": [
+  "wallapop"
+ ],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -784,18 +786,6 @@
    "ciudad": "Madrid",
    "distancia_km": 0.9861608386729145,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S Blanca",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1331802615",
-   "entrega": "En mano, 21 km",
-   "visto": "2026-12-06T11:25:25.261699+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Parla",
-   "distancia_km": 20.808940005853906,
-   "buen_precio": false
   }
  ]
 }
