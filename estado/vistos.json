@@ -9491,18 +9491,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim (PS5) con Mando y Caja",
-   "precio": 399.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-ps5-con-mando-y-caja-1332042734",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-06T22:43:43.213420+00:00",
-   "modelo": "PS5",
-   "ciudad": "Murcia",
-   "distancia_km": 350.1800350849521,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Ps5 1TB Lector de Disco",
    "precio": 375.0,
    "url": "https://es.wallapop.com/item/raqueta-de-padel-vibor-a-black-mamba-1332071587",
@@ -10187,7 +10175,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 6,
+  "wallapop": 7,
   "cex": 0,
   "ebay": 0
  }
