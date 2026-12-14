@@ -9623,18 +9623,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola Sony PlayStation 5 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1tb-1332073880",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-07T05:45:54.551872+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.6682149411810905,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB con Lector",
    "precio": 458.0,
    "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-con-lector-1332082261",
@@ -10319,7 +10307,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 2,
   "cex": 0,
   "ebay": 0
  }
