@@ -9602,7 +9602,23 @@
   "Wallapop:4z48d22o7vjy:460": "2026-12-14T00:27:38.951544+00:00",
   "Wallapop:9jdwg14vg46k:150": "2026-12-14T00:27:38.951544+00:00",
   "Wallapop:ejkm1nw5dqzx:145": "2026-12-14T00:27:38.951544+00:00",
-  "Wallapop:8j383kg1l1z9:405": "2026-12-14T00:27:38.951544+00:00"
+  "Wallapop:8j383kg1l1z9:405": "2026-12-14T00:27:38.951544+00:00",
+  "Wallapop:xzoge1lqx2j9:530": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:e65q4lvdm26o:720": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:nzxe3plqnp62:700": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:ejkm10xed9zx:625": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:wzyrd0lr7265:200": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:ejkm10x8e9zx:695": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:pj948lk53v6e:600": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:4z48dly158jy:750": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:8z88ylq428z3:629": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:8j383lmmr7z9:750": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:3zlmo74408jx:600": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:wzyrd0led265:600": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:0j28ml9v8mjy:680": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:ejkm10x3xrzx:450": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:w67vql3d186x:350": "2026-12-14T02:25:46.687130+00:00",
+  "Wallapop:wzvgx59myrzl:160": "2026-12-14T02:25:46.687130+00:00"
  },
  "activos": [
   {
@@ -10299,6 +10315,30 @@
    "modelo": "PS5 Estándar",
    "ciudad": "Madrid",
    "distancia_km": 0.6511183374292838,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1334419422",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-14T02:25:46.687130+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Arrecife",
+   "distancia_km": 1556.9034556292702,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X 1TB",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1334426723",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-14T02:25:46.687130+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1737.2280514266322,
    "buen_precio": false
   }
  ],

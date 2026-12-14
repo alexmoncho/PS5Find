@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T00:27:56+00:00",
+ "actualizado": "2026-12-14T02:26:04+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro",
+   "precio": 629.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-1334419422",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-14T02:25:46.687130+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Arrecife",
+   "distancia_km": 1556.9034556292702,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X 1TB",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-1334426723",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-14T02:25:46.687130+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1737.2280514266322,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 SLIM DISCO",
