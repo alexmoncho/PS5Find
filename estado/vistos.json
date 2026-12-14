@@ -9774,54 +9774,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola (PS5) Slim de Disco",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/consola-ps5-slim-de-disco-1332254980",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T16:01:51.546244+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Alicante/Alacant",
-   "distancia_km": 359.6604539928106,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim (PlayStation 5) con Disco y 1 Mando",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-con-disco-y-1-mando-1332248060",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T16:01:51.546244+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Valencia",
-   "distancia_km": 302.38048736907064,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Disco + 2 Mandos y Cascos",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-disco---2-mandos-y-cascos-1332283032",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T17:29:15.111581+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Badajoz",
-   "distancia_km": 327.78578790573425,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim con lector",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-con-lector-1332271122",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T17:29:15.111581+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Zaragoza",
-   "distancia_km": 274.5284816178855,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB completa",
    "precio": 410.0,
    "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-completa-1332305293",
@@ -10446,7 +10398,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 0,
+  "wallapop": 1,
   "cex": 0,
   "ebay": 0
  }
