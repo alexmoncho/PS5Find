@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-13T23:05:51+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-14T00:27:56+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 SLIM DISCO",
+   "precio": 460.0,
+   "url": "https://es.wallapop.com/item/camisa-ralph-lauren-beige-y-azul-1334409349",
+   "entrega": "En mano, 1 km",
+   "visto": "2026-12-14T00:27:38.951544+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Madrid",
+   "distancia_km": 0.6511183374292838,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PS5 Slim 1TB con su factura 1tb",
