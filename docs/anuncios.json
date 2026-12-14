@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:20:37+00:00",
+ "actualizado": "2026-12-14T20:50:50+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -629,18 +629,6 @@
    "modelo": "PS5 Digital",
    "ciudad": "Madrid",
    "distancia_km": 4.520026447813215,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB completa disco",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-completa-disco-1332347235",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T20:29:53.866749+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Albacete",
-   "distancia_km": 223.53569333520602,
    "buen_precio": true
   }
  ]
