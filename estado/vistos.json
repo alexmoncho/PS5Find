@@ -9774,30 +9774,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB completa",
-   "precio": 410.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-completa-1332305293",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T18:31:30.949560+00:00",
-   "modelo": "PS5",
-   "ciudad": "Badajoz",
-   "distancia_km": 326.8260316740934,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) Negra con Disco y Mando",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-negra-con-disco-y-mando-1332295375",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-07T18:31:30.949560+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Madrid",
-   "distancia_km": 1.0183879218935188,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 Slim 1TB completa disco",
    "precio": 350.0,
    "url": "https://es.wallapop.com/item/ps5-slim-1tb-completa-disco-1332347235",
@@ -10398,7 +10374,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 2,
   "cex": 0,
   "ebay": 0
  }
