@@ -9623,30 +9623,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Ps5 1TB Lector de Disco",
-   "precio": 375.0,
-   "url": "https://es.wallapop.com/item/raqueta-de-padel-vibor-a-black-mamba-1332071587",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T04:04:00.390324+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Zaragoza",
-   "distancia_km": 275.2229532086589,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S Blanca",
-   "precio": 240.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1332069167",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-07T04:04:00.390324+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Madrid",
-   "distancia_km": 0.5058026970057995,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Consola Sony PlayStation 5 1TB",
    "precio": 420.0,
    "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1tb-1332073880",
@@ -10343,7 +10319,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 0,
+  "wallapop": 1,
   "cex": 0,
   "ebay": 0
  }
