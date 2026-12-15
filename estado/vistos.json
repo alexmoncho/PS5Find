@@ -9871,66 +9871,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) con lector",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332584786",
-   "entrega": "En mano, 24 km",
-   "visto": "2026-12-08T14:41:12.364261+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Arganda del Rey",
-   "distancia_km": 24.09256415861576,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro con 2 mandos y juegos",
-   "precio": 610.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-con-2-mandos-y-juegos-1332581610",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T14:41:12.364261+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Valladolid",
-   "distancia_km": 162.36548962224026,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) con 2 mandos",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-2-mandos-1332579646",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T14:41:12.364261+00:00",
-   "modelo": "PS5",
-   "ciudad": "Zaragoza",
-   "distancia_km": 273.92958068851806,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 Slim Disc",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/gorra-con-estampado-y-visera-negra-1332614327",
-   "entrega": "En mano, 2 km",
-   "visto": "2026-12-08T15:58:36.077613+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 1.9867784524395384,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 (PS5)",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1332611892",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T15:58:36.077613+00:00",
-   "modelo": "PS5",
-   "ciudad": "Cañaveras",
-   "distancia_km": 110.97138649298975,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB",
    "precio": 460.0,
    "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1332665138",
@@ -10399,7 +10339,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 6,
+  "wallapop": 7,
   "cex": 0,
   "ebay": 0
  }
