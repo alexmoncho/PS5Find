@@ -9774,18 +9774,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1332384770",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-07T23:57:57.667699+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Las Palmas de Gran Canaria",
-   "distancia_km": 1737.0785032890046,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 pro",
    "precio": 579.0,
    "url": "https://es.wallapop.com/item/ps5-pro-1332390474",
@@ -10350,7 +10338,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 5,
+  "wallapop": 6,
   "cex": 0,
   "ebay": 0
  }
