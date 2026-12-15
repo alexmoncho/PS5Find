@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T06:34:35+00:00",
+ "actualizado": "2026-12-15T08:58:34+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -618,18 +618,6 @@
    "ciudad": "Girona",
    "distancia_km": 572.8504251799096,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro (PS5 Pro)",
-   "precio": 560.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1332417200",
-   "entrega": "En mano, 0 km",
-   "visto": "2026-12-08T07:57:00.005685+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Madrid",
-   "distancia_km": 0.13707116832588426,
-   "buen_precio": true
   }
  ]
 }
