@@ -1,6 +1,8 @@
 {
- "actualizado": "2026-12-15T02:40:57+00:00",
- "portales_con_error": [],
+ "actualizado": "2026-12-15T04:33:04+00:00",
+ "portales_con_error": [
+  "wallapop"
+ ],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
