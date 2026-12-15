@@ -9871,30 +9871,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Slim",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1332561731",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T13:19:10.167177+00:00",
-   "modelo": "PS5",
-   "ciudad": "Barcelona",
-   "distancia_km": 505.5034843822547,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1332554501",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T13:19:10.167177+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Don Benito",
-   "distancia_km": 246.0411271768968,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 (PS5) con lector",
    "precio": 450.0,
    "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-con-lector-1332584786",
@@ -10423,7 +10399,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 5,
+  "wallapop": 6,
   "cex": 0,
   "ebay": 0
  }
