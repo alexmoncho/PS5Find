@@ -9980,30 +9980,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 Slim con 2 mandos completa 1tb",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-con-2-mandos-completa-1tb-1332774714",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T22:55:28.328437+00:00",
-   "modelo": "PS5",
-   "ciudad": "Huesca",
-   "distancia_km": 334.8764658072411,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) Slim",
-   "precio": 390.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-slim-1332761654",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-08T22:55:28.328437+00:00",
-   "modelo": "PS5",
-   "ciudad": "Burgos",
-   "distancia_km": 214.20281515962762,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "Xbox Series S 512GB",
    "precio": 250.0,
    "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1332793199",
@@ -10412,7 +10388,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 3,
+  "wallapop": 4,
   "cex": 0,
   "ebay": 0
  }
