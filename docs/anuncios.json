@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T02:19:24+00:00",
+ "actualizado": "2026-12-16T03:10:49+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -426,18 +426,6 @@
    "ciudad": "Vilatenim",
    "distancia_km": 595.12070510961,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 SLIM1 TB",
-   "precio": 415.0,
-   "url": "https://es.wallapop.com/item/raqueta-de-padel-wingpadel-air-attack-1332806039",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-09T02:40:46.969273+00:00",
-   "modelo": "PS5",
-   "ciudad": "Monturque",
-   "distancia_km": 337.1810582243176,
-   "buen_precio": false
   }
  ]
 }
