@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T07:35:42+00:00",
+ "actualizado": "2026-12-16T08:51:48+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -389,18 +389,6 @@
    "modelo": "PS5",
    "ciudad": "Madrid",
    "distancia_km": 0.7740698684792319,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Blanca",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1332810422",
-   "entrega": "En mano, 2 km",
-   "visto": "2026-12-09T08:33:33.564142+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 2.1828890905464635,
    "buen_precio": true
   }
  ]
