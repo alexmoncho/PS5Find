@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:02:51+00:00",
+ "actualizado": "2026-12-16T02:19:24+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -437,18 +437,6 @@
    "modelo": "PS5",
    "ciudad": "Monturque",
    "distancia_km": 337.1810582243176,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S 512GB",
-   "precio": 250.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1332793199",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-09T01:18:24.877808+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Estrada de Reza",
-   "distancia_km": 407.85275198102187,
    "buen_precio": false
   }
  ]
