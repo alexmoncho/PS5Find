@@ -9980,18 +9980,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Slim con Disco",
-   "precio": 449.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-con-disco-1332946894",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-09T14:54:14.884270+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Pamplona/Iruña",
-   "distancia_km": 317.6159718285186,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 Pro",
    "precio": 629.0,
    "url": "https://es.wallapop.com/item/ps5-pro-1333073506",
@@ -10268,7 +10256,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 18,
+  "wallapop": 19,
   "cex": 0,
   "ebay": 0
  }
