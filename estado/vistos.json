@@ -9980,18 +9980,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PS5 Pro",
-   "precio": 629.0,
-   "url": "https://es.wallapop.com/item/ps5-pro-1333073506",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-09T21:05:38.849489+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "La Vegueta",
-   "distancia_km": 1555.3934962569986,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PS5 (PlayStation 5) 1TB",
    "precio": 415.0,
    "url": "https://es.wallapop.com/item/ps5-playstation-5-1tb-1333098477",
@@ -10256,7 +10244,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 24,
+  "wallapop": 25,
   "cex": 0,
   "ebay": 0
  }
