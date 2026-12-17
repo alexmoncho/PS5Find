@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-17T16:37:31+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-17T17:30:34+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 300.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1335635442",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-17T17:30:15.302603+00:00",
+   "modelo": "PS5",
+   "ciudad": "Zaragoza",
+   "distancia_km": 273.03992212542835,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro 2TB",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1335631719",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-17T17:30:15.302603+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Córdoba",
+   "distancia_km": 296.282461773563,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB Blanca",
