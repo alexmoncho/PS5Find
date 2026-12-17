@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T06:49:51+00:00",
+ "actualizado": "2026-12-17T07:54:10+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -258,18 +258,6 @@
    "ciudad": "Móstoles",
    "distancia_km": 16.54700056166824,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Blanca",
-   "precio": 310.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-blanca-1333150733",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-10T07:49:53.081365+00:00",
-   "modelo": "PS5",
-   "ciudad": "Elx/Elche",
-   "distancia_km": 350.27394773162456,
-   "buen_precio": true
   }
  ]
 }

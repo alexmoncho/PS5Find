@@ -10154,18 +10154,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim Blanca",
-   "precio": 310.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-blanca-1333150733",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-10T07:49:53.081365+00:00",
-   "modelo": "PS5",
-   "ciudad": "Elx/Elche",
-   "distancia_km": 350.27394773162456,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim 1TB",
    "precio": 420.0,
    "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1333468556",
@@ -10382,7 +10370,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 2,
+  "wallapop": 3,
   "cex": 0,
   "ebay": 0
  }
