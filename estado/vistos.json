@@ -10141,7 +10141,15 @@
   "Wallapop:36e5q7nnmn6d:419": "2026-12-17T03:35:49.852975+00:00",
   "Wallapop:9jdwg0573n6k:455": "2026-12-17T03:35:49.852975+00:00",
   "Wallapop:xzoge48rgwj9:490": "2026-12-17T03:35:49.852975+00:00",
-  "Wallapop:nzxe3xl28562:480": "2026-12-17T03:35:49.852975+00:00"
+  "Wallapop:nzxe3xl28562:480": "2026-12-17T03:35:49.852975+00:00",
+  "Wallapop:x6qqrg9ep56y:650": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:8j383wx192z9:675": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:pzpkve143lj3:500": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:p618x0704xz5:700": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:wzyrd1717x65:620": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:0j28m7r25djy:670": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:nz087pvolv6o:670": "2026-12-17T04:40:41.748390+00:00",
+  "Wallapop:v6gp8x15356e:350": "2026-12-17T04:40:41.748390+00:00"
  },
  "activos": [
   {
@@ -10358,6 +10366,18 @@
    "modelo": "Xbox Series S",
    "ciudad": "Ponteceso",
    "distancia_km": 533.2103055356599,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro 2TB/To",
+   "precio": 350.0,
+   "url": "https://es.wallapop.com/item/reloj-inteligtente-buytitti-tra3-1335449416",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-17T04:40:41.748390+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Sevilla",
+   "distancia_km": 390.41290617197063,
    "buen_precio": true
   }
  ],
