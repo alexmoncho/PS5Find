@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-18T15:34:11+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-18T16:32:52+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro 2TB",
+   "precio": 680.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1335923675",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-18T16:32:34.100655+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Almería",
+   "distancia_km": 411.4680094779098,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X Negra",
+   "precio": 430.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1335898675",
+   "entrega": "En mano, 28 km",
+   "visto": "2026-12-18T16:32:34.100655+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "Alcalá de Henares",
+   "distancia_km": 27.991314293847395,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro (PS5 Pro)",
