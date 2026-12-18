@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-18T03:41:31+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-18T04:43:17+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,42 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5",
+   "precio": 330.0,
+   "url": "https://es.wallapop.com/item/playstation-5-1335752317",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-18T04:42:57.167664+00:00",
+   "modelo": "PS5",
+   "ciudad": "Zaragoza",
+   "distancia_km": 273.5355700945852,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Sony PlayStation 5 (PS5) 1TB",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1335740688",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-18T04:42:57.167664+00:00",
+   "modelo": "PS5",
+   "ciudad": "Alp",
+   "distancia_km": 514.3754831114892,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series X",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/xbox-series-x-1335687030",
+   "entrega": "En mano, 16 km",
+   "visto": "2026-12-18T04:42:57.167664+00:00",
+   "modelo": "Xbox Series X",
+   "ciudad": "San Sebastián de Los Reyes",
+   "distancia_km": 16.11119452523676,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 (PS5) con lector de disco",
@@ -329,30 +363,6 @@
    "modelo": "PS5",
    "ciudad": "Teruel",
    "distancia_km": 220.74244208389413,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Slim 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-1tb-1333468556",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-11T04:37:48.561635+00:00",
-   "modelo": "PS5",
-   "ciudad": "Astorga",
-   "distancia_km": 301.3204787808183,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X 1TB Negra",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1tb-negra-1333470066",
-   "entrega": "En mano, 17 km",
-   "visto": "2026-12-11T04:37:48.561635+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Móstoles",
-   "distancia_km": 16.54700056166824,
    "buen_precio": false
   }
  ]
