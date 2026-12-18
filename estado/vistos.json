@@ -10462,18 +10462,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Slim",
-   "precio": 415.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1333477616",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-11T06:35:27.412280+00:00",
-   "modelo": "PS5",
-   "ciudad": "Teruel",
-   "distancia_km": 220.74244208389413,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Slim Digital 1TB",
    "precio": 385.0,
    "url": "https://es.wallapop.com/item/playstation-5-slim-digital-1tb-1333775298",
@@ -10786,7 +10774,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 2,
   "cex": 0,
   "ebay": 0
  }
