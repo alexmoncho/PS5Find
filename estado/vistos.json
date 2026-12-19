@@ -10718,7 +10718,33 @@
   "Wallapop:36e5q0kmmn6d:325": "2026-12-18T23:57:58.033465+00:00",
   "Wallapop:nz087k3yo76o:400": "2026-12-18T23:57:58.033465+00:00",
   "Wallapop:wzvgxp8nn4zl:385": "2026-12-18T23:57:58.033465+00:00",
-  "Wallapop:qzmm2kvx9gzv:430": "2026-12-18T23:57:58.033465+00:00"
+  "Wallapop:qzmm2kvx9gzv:430": "2026-12-18T23:57:58.033465+00:00",
+  "Wallapop:p618xwp922z5:185": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:4z48dm7w2wjy:169": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:pj9489oo1m6e:600": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:0j28mxpvlmjy:210": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:e65q4owo4m6o:480": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:8z88ydmd7dz3:699": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:pj9489o9y26e:120": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:wzyrdw38y565:605": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:9jdwgp3ro46k:185": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:nz087k5l376o:269": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:0j28mxpogrjy:750": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:vjrelg0v38zk:550": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:x6qqrepwee6y:500": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:pzpkv4n754j3:400": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:8z88ydmerlz3:650": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:wzyrdw395x65:520": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:4z48dm704ljy:600": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:v6gp8w9o356e:129": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:9jdwgp3pp26k:599": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:x6qqrep2wn6y:220": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:9jdwgp3mm26k:750": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:nzxe37kd9m62:400": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:v6gp8w9r0l6e:680": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:8j3831025yz9:400": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:mzn39dy8egjn:375": "2026-12-19T01:49:29.503807+00:00",
+  "Wallapop:qzmm2kk3nozv:210": "2026-12-19T01:49:29.503807+00:00"
  },
  "activos": [
   {
@@ -11068,10 +11094,22 @@
    "ciudad": "Alcalá de Henares",
    "distancia_km": 27.991314293847395,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Xbox Series S 512GB",
+   "precio": 210.0,
+   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1335981008",
+   "entrega": "En mano, 6 km",
+   "visto": "2026-12-19T01:49:29.503807+00:00",
+   "modelo": "Xbox Series S",
+   "ciudad": "Madrid",
+   "distancia_km": 6.4380195608242525,
+   "buen_precio": true
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 0,
   "cex": 0,
   "ebay": 0
  }
