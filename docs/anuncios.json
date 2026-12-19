@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T17:56:15+00:00",
+ "actualizado": "2026-12-19T18:34:50+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -366,30 +366,6 @@
    "ciudad": "Madrid",
    "distancia_km": 0.6511183374292838,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 Slim 1TB con su factura 1tb",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1tb-con-su-factura-1tb-1333987875",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-12T18:22:45.230922+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Burgos",
-   "distancia_km": 215.46637708578896,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 de disco",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-de-disco-1333968993",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-12T18:22:45.230922+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Valdenoches",
-   "distancia_km": 59.39427538721028,
-   "buen_precio": true
   }
  ]
 }
