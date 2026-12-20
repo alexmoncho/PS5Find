@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-20T03:36:02+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-20T04:36:07+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,18 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-1336335058",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-20T04:35:49.147799+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Zaragoza",
+   "distancia_km": 273.94766830246886,
+   "buen_precio": true
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Xbox Series X Negra",

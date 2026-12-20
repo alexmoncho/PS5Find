@@ -11011,7 +11011,25 @@
   "Wallapop:ejkm1yoo91zx:435": "2026-12-20T01:42:55.010238+00:00",
   "Wallapop:wzyrdkwgkp65:455": "2026-12-20T01:42:55.010238+00:00",
   "Wallapop:8j383q1m4yz9:459": "2026-12-20T01:42:55.010238+00:00",
-  "Wallapop:qjwrm3wkwg6o:650": "2026-12-20T01:42:55.010238+00:00"
+  "Wallapop:qjwrm3wkwg6o:650": "2026-12-20T01:42:55.010238+00:00",
+  "Wallapop:36e5qyy3oy6d:570": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:pzpkv000m5j3:750": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:qjwrm3339g6o:200": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:pj948ww91m6e:630": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:8z88y77d7lz3:750": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:9jdwgyyprd6k:629": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:8j383qq1x2z9:450": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:p618xgg3p7z5:729": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:pj948wwlg26e:169": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:nz087ee14d6o:149": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:wzvgxoovedzl:750": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:9jdwgyy4q26k:550": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:qjwrm337546o:600": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:4z48d550q8jy:499": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:wzyrdkko7565:655": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:pj948w4lr06e:700": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:qjwrm33gwe6o:400": "2026-12-20T04:35:49.147799+00:00",
+  "Wallapop:mzn39nn720jn:419": "2026-12-20T04:35:49.147799+00:00"
  },
  "activos": [
   {
@@ -11349,10 +11367,22 @@
    "ciudad": "Urretxu",
    "distancia_km": 318.436782382728,
    "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-1336335058",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-20T04:35:49.147799+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Zaragoza",
+   "distancia_km": 273.94766830246886,
+   "buen_precio": true
   }
  ],
  "fallos": {
-  "wallapop": 2,
+  "wallapop": 0,
   "cex": 0,
   "ebay": 0
  }
