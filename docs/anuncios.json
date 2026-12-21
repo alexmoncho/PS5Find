@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T12:52:23+00:00",
+ "actualizado": "2026-12-21T13:57:09+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "PlayStation 5 Pro 2TB con 2 Mandos",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-con-2-mandos-1336778189",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-21T13:56:50.250163+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Paseo Industrial Candelaria",
+   "distancia_km": 1770.3254206007175,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 Pro",
+   "precio": 750.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-1336774462",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-21T13:56:50.250163+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Valencia",
+   "distancia_km": 303.24548010897985,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Ps5 slim",
