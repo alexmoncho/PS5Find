@@ -11501,18 +11501,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5) Slim",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-slim-1334598764",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-14T15:52:28.295666+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.5847571956055665,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 (PS5) con 2 mandos y soporte",
    "precio": 350.0,
    "url": "https://es.wallapop.com/item/playstation-5-ps5-con-2-mandos-y-soporte-1334766020",
@@ -11897,7 +11885,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 1,
+  "wallapop": 2,
   "cex": 0,
   "ebay": 0
  }
