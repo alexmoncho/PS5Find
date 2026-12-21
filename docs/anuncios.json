@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T23:34:52+00:00",
+ "actualizado": "2026-12-21T01:11:47+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -401,18 +401,6 @@
    "modelo": "Xbox Series X",
    "ciudad": "Las Palmas de Gran Canaria",
    "distancia_km": 1737.2280514266322,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 SLIM DISCO",
-   "precio": 460.0,
-   "url": "https://es.wallapop.com/item/camisa-ralph-lauren-beige-y-azul-1334409349",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-14T00:27:38.951544+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Madrid",
-   "distancia_km": 0.6511183374292838,
    "buen_precio": false
   }
  ]
