@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-22T00:49:38+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-22T01:57:03+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,42 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-1336954187",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-22T01:56:44.052436+00:00",
+   "modelo": "PS5",
+   "ciudad": "Sabadell",
+   "distancia_km": 504.08037459934724,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 (PS5)",
+   "precio": 379.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-ps5-1336953026",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-22T01:56:44.052436+00:00",
+   "modelo": "PS5",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1739.2200166846178,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola Sony PlayStation 5 Pro (PS5 Pro)",
+   "precio": 679.0,
+   "url": "https://es.wallapop.com/item/consola-sony-playstation-5-pro-ps5-pro-1336952078",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-22T01:56:44.052436+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1739.2200166846178,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro",
