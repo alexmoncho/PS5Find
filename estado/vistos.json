@@ -11663,57 +11663,17 @@
   "Wallapop:nz087539y76o:500": "2026-12-22T01:56:44.052436+00:00",
   "Wallapop:3zlmoq7122jx:390": "2026-12-22T01:56:44.052436+00:00",
   "Wallapop:wzyrd39o9e65:350": "2026-12-22T01:56:44.052436+00:00",
-  "Wallapop:36e5q2pd0v6d:380": "2026-12-22T01:56:44.052436+00:00"
+  "Wallapop:36e5q2pd0v6d:380": "2026-12-22T01:56:44.052436+00:00",
+  "Wallapop:4z48d7xrl8jy:149": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:pj948o2rxo6e:179": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:pzpkvnewn9j3:729": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:xzoge543qlj9:550": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:pzpkvnedmlj3:699": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:xzoge54gv4j9:549": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:vjrel05qgwzk:600": "2026-12-22T02:49:51.108082+00:00",
+  "Wallapop:p618xn08exz5:435": "2026-12-22T02:49:51.108082+00:00"
  },
  "activos": [
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) con 2 mandos y soporte",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-2-mandos-y-soporte-1334766020",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-15T02:40:36.703110+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.9921403963645677,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 (PS5)",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-1334760598",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-15T02:40:36.703110+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.8458909693695462,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) con mando y soporte",
-   "precio": 370.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-mando-y-soporte-1334757501",
-   "entrega": "En mano, 1 km",
-   "visto": "2026-12-15T02:40:36.703110+00:00",
-   "modelo": "PS5",
-   "ciudad": "Madrid",
-   "distancia_km": 0.9921403963645677,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PS5 (PlayStation 5) con lector y 2 mandos",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/ps5-playstation-5-con-lector-y-2-mandos-1334752042",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-15T02:40:36.703110+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Fuengirola",
-   "distancia_km": 437.6937589831808,
-   "buen_precio": true
-  },
   {
    "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB",
