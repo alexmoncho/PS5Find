@@ -11769,18 +11769,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB/To",
-   "precio": 350.0,
-   "url": "https://es.wallapop.com/item/reloj-inteligtente-buytitti-tra3-1335449416",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-17T04:40:41.748390+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Sevilla",
-   "distancia_km": 390.41290617197063,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB Blanca",
    "precio": 580.0,
    "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-blanca-1335494744",
@@ -12141,7 +12129,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 13,
+  "wallapop": 14,
   "cex": 0,
   "ebay": 0
  }
