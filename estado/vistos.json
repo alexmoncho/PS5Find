@@ -11769,30 +11769,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 480.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1335399193",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-16T23:00:13.927240+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Alzira",
-   "distancia_km": 312.26707279481684,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S Blanca",
-   "precio": 200.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-blanca-1335369820",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-16T23:00:13.927240+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Ponteceso",
-   "distancia_km": 533.2103055356599,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB/To",
    "precio": 350.0,
    "url": "https://es.wallapop.com/item/reloj-inteligtente-buytitti-tra3-1335449416",
@@ -12165,7 +12141,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 12,
+  "wallapop": 13,
   "cex": 0,
   "ebay": 0
  }
