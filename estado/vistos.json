@@ -11769,30 +11769,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) con lector de disco",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-lector-de-disco-1335727069",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-17T23:33:36.244347+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Playa Honda",
-   "distancia_km": 1560.215952395713,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5  slim con factura 1tb",
-   "precio": 340.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-con-factura-1tb-1335714456",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-17T23:33:36.244347+00:00",
-   "modelo": "PS5",
-   "ciudad": "Murcia",
-   "distancia_km": 349.69028490701754,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5",
    "precio": 330.0,
    "url": "https://es.wallapop.com/item/playstation-5-1335752317",
@@ -12057,7 +12033,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 16,
+  "wallapop": 17,
   "cex": 0,
   "ebay": 0
  }

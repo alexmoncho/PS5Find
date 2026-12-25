@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T20:48:32+00:00",
+ "actualizado": "2026-12-25T01:10:42+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -306,30 +306,6 @@
    "ciudad": "San Sebastián de Los Reyes",
    "distancia_km": 16.11119452523676,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 (PS5) con lector de disco",
-   "precio": 380.0,
-   "url": "https://es.wallapop.com/item/playstation-5-ps5-con-lector-de-disco-1335727069",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-17T23:33:36.244347+00:00",
-   "modelo": "PS5 Estándar",
-   "ciudad": "Playa Honda",
-   "distancia_km": 1560.215952395713,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5  slim con factura 1tb",
-   "precio": 340.0,
-   "url": "https://es.wallapop.com/item/playstation-5-slim-con-factura-1tb-1335714456",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-17T23:33:36.244347+00:00",
-   "modelo": "PS5",
-   "ciudad": "Murcia",
-   "distancia_km": 349.69028490701754,
-   "buen_precio": true
   }
  ]
 }
