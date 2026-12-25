@@ -11769,42 +11769,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5",
-   "precio": 330.0,
-   "url": "https://es.wallapop.com/item/playstation-5-1335752317",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "PS5",
-   "ciudad": "Zaragoza",
-   "distancia_km": 273.5355700945852,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 (PS5) 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1335740688",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "PS5",
-   "ciudad": "Alp",
-   "distancia_km": 514.3754831114892,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1335687030",
-   "entrega": "En mano, 16 km",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "San Sebastián de Los Reyes",
-   "distancia_km": 16.11119452523676,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro (PS5 Pro)",
    "precio": 700.0,
    "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1335762010",
@@ -12033,7 +11997,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 17,
+  "wallapop": 18,
   "cex": 0,
   "ebay": 0
  }

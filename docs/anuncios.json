@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T01:10:42+00:00",
+ "actualizado": "2026-12-25T07:58:19+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -269,42 +269,6 @@
    "modelo": "PS5 Pro",
    "ciudad": "Valladolid",
    "distancia_km": 162.06584096836758,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5",
-   "precio": 330.0,
-   "url": "https://es.wallapop.com/item/playstation-5-1335752317",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "PS5",
-   "ciudad": "Zaragoza",
-   "distancia_km": 273.5355700945852,
-   "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Sony PlayStation 5 (PS5) 1TB",
-   "precio": 420.0,
-   "url": "https://es.wallapop.com/item/sony-playstation-5-ps5-1tb-1335740688",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "PS5",
-   "ciudad": "Alp",
-   "distancia_km": 514.3754831114892,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X",
-   "precio": 450.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-1335687030",
-   "entrega": "En mano, 16 km",
-   "visto": "2026-12-18T04:42:57.167664+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "San Sebastián de Los Reyes",
-   "distancia_km": 16.11119452523676,
    "buen_precio": false
   }
  ]
