@@ -11769,18 +11769,6 @@
  "activos": [
   {
    "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro (PS5 Pro)",
-   "precio": 700.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-ps5-pro-1335762010",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T12:44:45.773102+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Valladolid",
-   "distancia_km": 162.06584096836758,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
    "titulo": "PlayStation 5 Pro 2TB",
    "precio": 680.0,
    "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1335923675",
@@ -11997,7 +11985,7 @@
   }
  ],
  "fallos": {
-  "wallapop": 18,
+  "wallapop": 19,
   "cex": 0,
   "ebay": 0
  }
