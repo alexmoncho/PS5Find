@@ -1,8 +1,6 @@
 {
- "actualizado": "2026-12-25T15:37:57+00:00",
- "portales_con_error": [
-  "wallapop"
- ],
+ "actualizado": "2026-12-25T21:12:44+00:00",
+ "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -43,6 +41,54 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Versión Disco 430€ fijo",
+   "precio": 430.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-version-disco-1338077137",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-25T21:12:23.554803+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "El Mami",
+   "distancia_km": 409.6389029514255,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1338075636",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-25T21:12:23.554803+00:00",
+   "modelo": "PS5",
+   "ciudad": "Valencia",
+   "distancia_km": 302.2259501327,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Pro 2TB con lector Blu-ray y mando Edge",
+   "precio": 600.0,
+   "url": "https://es.wallapop.com/item/ps5-pro-2tb-con-lector-blu-ray-y-mando-edge-1338016806",
+   "entrega": "En mano, 3 km",
+   "visto": "2026-12-25T21:12:23.554803+00:00",
+   "modelo": "PS5 Pro",
+   "ciudad": "Madrid",
+   "distancia_km": 2.76804982311914,
+   "buen_precio": true
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "PS5 Slim (PlayStation 5 Slim)",
+   "precio": 450.0,
+   "url": "https://es.wallapop.com/item/ps5-slim-playstation-5-slim-1337985037",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-25T21:12:23.554803+00:00",
+   "modelo": "PS5 Estándar",
+   "ciudad": "Las Palmas de Gran Canaria",
+   "distancia_km": 1739.4305037777826,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola Sony PlayStation 5",
@@ -234,30 +280,6 @@
    "ciudad": "Madrid",
    "distancia_km": 6.4380195608242525,
    "buen_precio": true
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "PlayStation 5 Pro 2TB",
-   "precio": 680.0,
-   "url": "https://es.wallapop.com/item/playstation-5-pro-2tb-1335923675",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-18T16:32:34.100655+00:00",
-   "modelo": "PS5 Pro",
-   "ciudad": "Almería",
-   "distancia_km": 411.4680094779098,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series X Negra",
-   "precio": 430.0,
-   "url": "https://es.wallapop.com/item/xbox-series-x-negra-1335898675",
-   "entrega": "En mano, 28 km",
-   "visto": "2026-12-18T16:32:34.100655+00:00",
-   "modelo": "Xbox Series X",
-   "ciudad": "Alcalá de Henares",
-   "distancia_km": 27.991314293847395,
-   "buen_precio": false
   }
  ]
 }
