@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T01:31:58+00:00",
+ "actualizado": "2026-12-26T08:25:35+00:00",
  "portales_con_error": [],
  "modelos": {
   "Xbox Series S": {
@@ -41,6 +41,30 @@
   }
  },
  "anuncios": [
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 (PS5) Blanca",
+   "precio": 400.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-ps5-blanca-1338141857",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-26T08:25:16.559914+00:00",
+   "modelo": "PS5",
+   "ciudad": "Sevilla",
+   "distancia_km": 390.23869137847464,
+   "buen_precio": false
+  },
+  {
+   "fuente": "Wallapop",
+   "titulo": "Consola PlayStation 5 Slim Blanca",
+   "precio": 420.0,
+   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-blanca-1338129853",
+   "entrega": "Envío protegido",
+   "visto": "2026-12-26T08:25:16.559914+00:00",
+   "modelo": "PS5",
+   "ciudad": "Córdoba",
+   "distancia_km": 296.21021244649006,
+   "buen_precio": false
+  },
   {
    "fuente": "Wallapop",
    "titulo": "Consola PlayStation 5 Versión Disco 430€ fijo",
@@ -268,18 +292,6 @@
    "ciudad": "Córdoba",
    "distancia_km": 295.9157371998623,
    "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Xbox Series S 512GB",
-   "precio": 210.0,
-   "url": "https://es.wallapop.com/item/xbox-series-s-512gb-1335981008",
-   "entrega": "En mano, 6 km",
-   "visto": "2026-12-19T01:49:29.503807+00:00",
-   "modelo": "Xbox Series S",
-   "ciudad": "Madrid",
-   "distancia_km": 6.4380195608242525,
-   "buen_precio": true
   }
  ]
 }
