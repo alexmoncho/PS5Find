@@ -1,6 +1,8 @@
 {
- "actualizado": "2026-12-26T08:25:35+00:00",
- "portales_con_error": [],
+ "actualizado": "2026-12-26T15:09:31+00:00",
+ "portales_con_error": [
+  "wallapop"
+ ],
  "modelos": {
   "Xbox Series S": {
    "buen_precio": 220,
@@ -279,18 +281,6 @@
    "modelo": "Xbox Series X",
    "ciudad": "Urretxu",
    "distancia_km": 318.436782382728,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Consola PlayStation 5 Slim",
-   "precio": 415.0,
-   "url": "https://es.wallapop.com/item/consola-playstation-5-slim-1336089926",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-19T10:28:21.031977+00:00",
-   "modelo": "PS5",
-   "ciudad": "Córdoba",
-   "distancia_km": 295.9157371998623,
    "buen_precio": false
   }
  ]
