@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T01:31:46+00:00",
+ "actualizado": "2026-12-28T09:32:58+00:00",
  "portales_con_error": [
   "wallapop"
  ],
@@ -233,18 +233,6 @@
    "modelo": "PS5 Pro",
    "ciudad": "Valencia",
    "distancia_km": 303.24548010897985,
-   "buen_precio": false
-  },
-  {
-   "fuente": "Wallapop",
-   "titulo": "Ps5 slim",
-   "precio": 400.0,
-   "url": "https://es.wallapop.com/item/ps5-slim-1336653142",
-   "entrega": "Envío protegido",
-   "visto": "2026-12-21T02:31:12.809960+00:00",
-   "modelo": "PS5",
-   "ciudad": "Huelva",
-   "distancia_km": 448.34139599745293,
    "buen_precio": false
   }
  ]
